@@ -6,21 +6,21 @@
   "volume": "Vol. I",
   "number": 361,
   "issueLine": "Vol. I, No. 361",
-  "editionName": "Morning Tide",
+  "editionName": "Midday Leaf",
   "dateIso": "2026-12-27",
   "dateDisplay": "Sunday, 27 December 2026",
-  "generatedAt": "2026-12-27T06:04:29.243835+08:00",
+  "generatedAt": "2026-12-27T14:01:21.565968+08:00",
   "timezone": "HKT",
   "weather": {
     "source": "Hong Kong Observatory",
     "sourceUrl": "https://www.hko.gov.hk/en/index.html",
-    "tempC": 9,
-    "humidity": 34,
+    "tempC": 14,
+    "humidity": 27,
     "place": "Hong Kong Observatory",
-    "updatedIso": "2026-12-27T06:02:00+08:00",
-    "line": "6:02 AM HKT — 9°C at the Hong Kong Observatory, humidity 34%. An intense winter monsoon is affecting the coast of Guangdong.",
-    "forecast": "Cold in the morning. Very cold in the New Territories. Temperatures will be significantly lower on high ground. Very dry and becoming fine. The maximum temperature will be around 15 degrees during the day. Moderate to fresh north to northeasterly winds, occasionally strong offshore and on high ground at first.",
-    "general": "An intense winter monsoon is affecting the coast of Guangdong. Locally, it was cold this morning. Temperatures over most parts of the territory fell to around 9 degrees. Temperatures on high ground were significantly lower. Up to 5:30 a.m., the minimum temperature recorded at the Observatory was 9.4 degrees, the lowest so far this winter."
+    "updatedIso": "2026-12-27T13:02:00+08:00",
+    "line": "1:02 PM HKT — 14°C at the Hong Kong Observatory, humidity 27%. The winter monsoon is affecting Guangdong.",
+    "forecast": "It will be fine. Very dry in the afternoon. Moderate to fresh north to northeasterly winds, occasionally strong offshore and on high ground at first.",
+    "general": "The winter monsoon is affecting Guangdong. The weather is fine and very dry over the region. Locally, the relative humidity over the territory generally stayed at about 30 per cent around noon."
   },
   "desks": {
     "world": {
@@ -81,117 +81,254 @@
     }
   },
   "front": [
-    "20-women-killed-in-second-nigeria-stampede-during-christmas-food-distrib-0c5720",
-    "behind-a-unesco-recognised-indonesian-food-staple-a-livelihood-increasin-67e5ad",
-    "suspected-russian-drone-crashes-in-southeast-poland-f98dfb",
-    "crowd-crush-kills-21-people-waiting-for-food-and-christmas-gifts-in-nige-b58b82",
-    "israeli-military-says-it-struck-senior-hezbollah-member-4210dd",
-    "russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-d4f0c6",
+    "israel-says-it-killed-hezbollah-chief-of-staff-in-lebanon-6a569d",
+    "hezbollah-says-top-commander-killed-in-israeli-strike-near-beirut-776b7d",
+    "wave-of-us-military-aircraft-positioning-near-cuba-report-3f7245",
+    "us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been-7aad5f",
     "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7",
-    "heavy-rain-and-strong-winds-sweep-in-on-boxing-day-ced2da",
     "harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-as-christmas-day-viewi-f074dc",
     "wait-wait-for-december-26-2026-one-more-gift-under-the-tree-2466ab",
-    "can-ai-topple-live-action-china-leads-the-trend-as-microdramas-captivate-287c93",
-    "israel-s-new-pm-warns-against-incitement-as-anti-government-protest-turn-8778c7",
-    "could-drink-makers-switch-to-cartons-beverage-container-return-scheme-pu-a2a31e",
-    "commentary-it-s-time-to-socially-exile-the-speakerphone-set-and-their-se-848e5a",
-    "hezbollah-s-top-military-commander-targeted-in-air-strike-israel-says-e0673e",
-    "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activity-draws-att-f540fe"
+    "npr-s-scott-simon-reflects-on-the-year-and-thanks-weekend-edition-listen-35a135",
+    "charity-calls-for-better-mental-health-support-for-ethnic-minority-hongk-52ef54",
+    "breaking-the-fall-how-two-hong-kong-stuntmen-survive-a-fading-soundstage-dbd142",
+    "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f",
+    "recent-data-breaches-in-singapore-involved-use-of-ai-enabled-tools-inclu-7d3329",
+    "australia-v-new-zealand-third-men-s-test-day-two-live-34e8c8",
+    "bill-belichick-spared-five-gallon-mayonnaise-bath-as-illinois-rout-unc-i-e5da2d",
+    "burrow-throws-four-tds-in-bengals-rout-before-commanders-rally-past-viki-69164d",
+    "tribeca-loyal-extends-lead-in-sydney-to-hobart-race-as-first-retirements-6fbdd0"
   ],
   "stories": {
-    "could-drink-makers-switch-to-cartons-beverage-container-return-scheme-pu-a2a31e": {
-      "id": "could-drink-makers-switch-to-cartons-beverage-container-return-scheme-pu-a2a31e",
-      "headline": "Could drink makers switch to cartons? Beverage container return scheme puts packaging in spotlight",
-      "deck": "Drink cartons may not be better for the environment than plastic bottles or metal cans, but they are not subject to a 10-cent deposit fee.",
-      "precis": "Could drink makers switch to cartons? Beverage container return scheme puts packaging in spotlight, according to CNA. Drink cartons may not be better for the environment than plastic bottles or metal cans, but they are not subject to a 10-cent deposit fee. Read the original at CNA.",
+    "recent-data-breaches-in-singapore-involved-use-of-ai-enabled-tools-inclu-7d3329": {
+      "id": "recent-data-breaches-in-singapore-involved-use-of-ai-enabled-tools-inclu-7d3329",
+      "headline": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
+      "deck": "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said.",
+      "precis": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA, according to CNA. The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said. Read the original at CNA.",
       "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/singapore/bcrs-drink-container-carton-6736326",
+      "sourceUrl": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
       "sourceHome": "https://www.channelnewsasia.com/",
       "author": "",
       "published": {
-        "iso": "2026-12-27T06:00:00+08:00",
-        "display": "27 December 2026, 6:00 AM HKT",
-        "short": "27 Dec, 6:00 AM HKT",
+        "iso": "2026-12-27T12:48:00+08:00",
+        "display": "27 December 2026, 12:48 PM HKT",
+        "short": "27 Dec, 12:48 PM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "world",
-      "image": "https://dam.mediacorp.sg/image/upload/s--59Zq5PnH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/25/4-panel-composite_0.png?itok=nIjWRo_g",
+      "image": "https://dam.mediacorp.sg/image/upload/s--yRYS4WhV--/c_crop,h_1124,w_1998,x_0,y_208/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/2026-12-21t181344z_273372000_rc2b8oa48zds_rtrmadp_3_netherlands-cybersecurity-court.JPG?itok=e83iZJz3",
       "imageCredit": "CNA (feed image)",
       "video": null,
-      "summarySource": "Drink cartons may not be better for the environment than plastic bottles or metal cans, but they are not subject to a 10-cent deposit fee.",
+      "summarySource": "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said.",
       "related": []
     },
-    "commentary-it-s-time-to-socially-exile-the-speakerphone-set-and-their-se-848e5a": {
-      "id": "commentary-it-s-time-to-socially-exile-the-speakerphone-set-and-their-se-848e5a",
-      "headline": "Commentary: It’s time to socially exile the ‘speakerphone set’ and their secondhand noise",
-      "deck": "We must band together against those who blast noise from their phones without headphones, says this writer for the New York Times.",
-      "precis": "Commentary: It’s time to socially exile the ‘speakerphone set’ and their secondhand noise, according to CNA. We must band together against those who blast noise from their phones without headphones, says this writer for the New York Times. Read the original at CNA.",
-      "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/commentary/noise-public-transport-music-phone-secondhand-smoke-6735906",
-      "sourceHome": "https://www.channelnewsasia.com/",
+    "people-killed-in-crush-at-cameroon-stadium-before-tiakola-concert-ceb6a2": {
+      "id": "people-killed-in-crush-at-cameroon-stadium-before-tiakola-concert-ceb6a2",
+      "headline": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "deck": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "precis": "People killed in crush at Cameroon stadium before Tiakola concert, according to BBC News. A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say. Read the original at BBC News.",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+      "sourceHome": "https://www.bbc.com/news",
       "author": "",
       "published": {
-        "iso": "2026-12-27T06:00:00+08:00",
-        "display": "27 December 2026, 6:00 AM HKT",
-        "short": "27 Dec, 6:00 AM HKT",
+        "iso": "2026-12-27T13:20:03+08:00",
+        "display": "27 December 2026, 1:20 PM HKT",
+        "short": "27 Dec, 1:20 PM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "world",
-      "image": "https://dam.mediacorp.sg/image/upload/s--l4etyRTO--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2023/10/27/istock-530809200.jpg?itok=V0iq7B7n",
-      "imageCredit": "CNA (feed image)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "imageCredit": "BBC News (feed image)",
       "video": null,
-      "summarySource": "We must band together against those who blast noise from their phones without headphones, says this writer for the New York Times.",
+      "summarySource": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
       "related": []
     },
-    "hezbollah-s-top-military-commander-targeted-in-air-strike-israel-says-e0673e": {
-      "id": "hezbollah-s-top-military-commander-targeted-in-air-strike-israel-says-e0673e",
-      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "hezbollah-s-top-military-commander-killed-in-israeli-air-strike-e0673e": {
+      "id": "hezbollah-s-top-military-commander-killed-in-israeli-air-strike-e0673e",
+      "headline": "Hezbollah's top military commander killed in Israeli air strike",
       "deck": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "precis": "Hezbollah's top military commander targeted in air strike, Israel says. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. Read the original at BBC News.",
+      "precis": "Hezbollah's top military commander killed in Israeli air strike, according to BBC News. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. Read the original at BBC News.",
       "source": "BBC News",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
       "sourceHome": "https://www.bbc.com/news",
       "author": "",
       "published": {
-        "iso": "2026-12-27T05:38:10+08:00",
-        "display": "27 December 2026, 5:38 AM HKT",
-        "short": "27 Dec, 5:38 AM HKT",
+        "iso": "2026-12-27T13:17:18+08:00",
+        "display": "27 December 2026, 1:17 PM HKT",
+        "short": "27 Dec, 1:17 PM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "world",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
       "imageCredit": "BBC News (feed image)",
       "video": null,
       "summarySource": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "related": []
+      "related": [
+        "hezbollah-says-top-commander-killed-in-israeli-strike-near-beirut-776b7d"
+      ]
     },
-    "suspected-russian-drone-crashes-in-southeast-poland-f98dfb": {
-      "id": "suspected-russian-drone-crashes-in-southeast-poland-f98dfb",
-      "headline": "Suspected Russian drone crashes in southeast Poland",
-      "deck": "\"Most likely, this drone was disabled by electronic interceptors and, as a result of being disabled, changed its flight path,\" say local authorities.",
-      "precis": "Suspected Russian drone crashes in southeast Poland, according to CNA. \"Most likely, this drone was disabled by electronic interceptors and, as a result of being disabled, changed its flight path,\" say local authorities. Read the original at CNA.",
-      "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/world/russian-drone-crash-southeast-poland-6737866",
-      "sourceHome": "https://www.channelnewsasia.com/",
+    "england-faces-more-water-restrictions-this-summer-unless-heavy-rain-fall-1257f6": {
+      "id": "england-faces-more-water-restrictions-this-summer-unless-heavy-rain-fall-1257f6",
+      "headline": "England faces more water restrictions this summer unless heavy rain falls",
+      "deck": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+      "precis": "England faces more water restrictions this summer unless heavy rain falls. Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full. Read the original at BBC News.",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo",
+      "sourceHome": "https://www.bbc.com/news",
       "author": "",
       "published": {
-        "iso": "2026-12-27T05:25:23+08:00",
-        "display": "27 December 2026, 5:25 AM HKT",
-        "short": "27 Dec, 5:25 AM HKT",
+        "iso": "2026-12-27T13:08:33+08:00",
+        "display": "27 December 2026, 1:08 PM HKT",
+        "short": "27 Dec, 1:08 PM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "world",
-      "image": "https://dam.mediacorp.sg/image/upload/s--YgZ8WCOX--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-09T204459Z_1_LYNXMPEMB822D_RTROPTP_3_UKRAINE-CRISIS-POLAND.JPG?itok=CCFYlggU",
-      "imageCredit": "CNA (feed image)",
-      "video": {
-        "youtubeId": "-xXPyz-zuS8",
-        "channel": "FRANCE 24 English",
-        "title": "Suspected Russian plane near Porvoo • FRANCE 24 English",
-        "watchUrl": "https://www.youtube.com/watch?v=-xXPyz-zuS8",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/-xXPyz-zuS8",
-        "poster": "https://i.ytimg.com/vi/-xXPyz-zuS8/hqdefault.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "BBC News (feed image)",
+      "video": null,
+      "summarySource": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+      "related": []
+    },
+    "hezbollah-says-top-commander-killed-in-israeli-strike-near-beirut-776b7d": {
+      "id": "hezbollah-says-top-commander-killed-in-israeli-strike-near-beirut-776b7d",
+      "headline": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "deck": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the…",
+      "precis": "Hezbollah says top commander killed in Israeli strike near Beirut. Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israel and Lebanon agreed to a US-brokered ceasefire in June. Read the original at The Guardian.",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "sourceHome": "https://www.theguardian.com/",
+      "author": "William Christou",
+      "published": {
+        "iso": "2026-12-27T13:40:00+08:00",
+        "display": "27 December 2026, 1:40 PM HKT",
+        "short": "27 Dec, 1:40 PM HKT",
+        "folio": "Sunday, 27 December 2026"
       },
-      "summarySource": "\"Most likely, this drone was disabled by electronic interceptors and, as a result of being disabled, changed its flight path,\" say local authorities.",
+      "desk": "world",
+      "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=aab97a4a7f1d5bf0b19a1dd927337993",
+      "imageCredit": "The Guardian (feed image)",
+      "video": {
+        "youtubeId": "xPdUCxU-Pn4",
+        "channel": "Associated Press",
+        "title": "Israel says it struck a Hezbollah official in the Mount Lebanon area near Beirut",
+        "watchUrl": "https://www.youtube.com/watch?v=xPdUCxU-Pn4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/xPdUCxU-Pn4",
+        "poster": "https://i.ytimg.com/vi/xPdUCxU-Pn4/hqdefault.jpg"
+      },
+      "summarySource": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israe",
+      "related": [
+        "hezbollah-s-top-military-commander-killed-in-israeli-air-strike-e0673e",
+        "israel-says-it-killed-hezbollah-chief-of-staff-in-lebanon-6a569d"
+      ]
+    },
+    "up-to-88-a-swim-victorian-council-latest-to-consider-closing-or-scaling-d6b5fc": {
+      "id": "up-to-88-a-swim-victorian-council-latest-to-consider-closing-or-scaling-d6b5fc",
+      "headline": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "deck": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or…",
+      "precis": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost, according to The Guardian. Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nation’s swimming infrastructure. The regional council of Loddon Shire, north of Bendigo, voted this month to accept the recommendations of an external review giving a bleak outlook on the viability of public pools in the small goldfield Read the original at The Guardian.",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+      "sourceHome": "https://www.theguardian.com/",
+      "author": "Stephanie Convery",
+      "published": {
+        "iso": "2026-12-27T13:12:28+08:00",
+        "display": "27 December 2026, 1:12 PM HKT",
+        "short": "27 Dec, 1:12 PM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "world",
+      "image": "https://i.guim.co.uk/img/media/f151ad2e7cb4919bc346b6a212dadd58fc6b5f01/203_0_1658_1326/master/1658.jpg?width=140&quality=85&auto=format&fit=max&s=b0fc3a75710270557afc66784570ff31",
+      "imageCredit": "The Guardian (feed image)",
+      "video": null,
+      "summarySource": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nat",
+      "related": []
+    },
+    "india-news-texas-couple-held-over-child-sexual-abuse-244260": {
+      "id": "india-news-texas-couple-held-over-child-sexual-abuse-244260",
+      "headline": "India news: Texas couple held over child sexual abuse",
+      "deck": "The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram.",
+      "precis": "India news: Texas couple held over child sexual abuse, according to Deutsche Welle. The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest. Read the original at Deutsche Welle.",
+      "source": "Deutsche Welle",
+      "sourceUrl": "https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-rdf",
+      "sourceHome": "https://www.dw.com/",
+      "author": "",
+      "published": {
+        "iso": "2026-12-27T13:54:00+08:00",
+        "display": "27 December 2026, 1:54 PM HKT",
+        "short": "27 Dec, 1:54 PM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "world",
+      "image": null,
+      "imageCredit": "",
+      "video": null,
+      "summarySource": "The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.",
+      "related": []
+    },
+    "bunnings-warns-all-online-customers-they-may-have-been-affected-in-cyber-e351fd": {
+      "id": "bunnings-warns-all-online-customers-they-may-have-been-affected-in-cyber-e351fd",
+      "headline": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "deck": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news…",
+      "precis": "Bunnings warns all online customers they may have been affected in cyber-attack. Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, telling customers malicious code had been on its retail websites for months. Read the original at The Guardian.",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "sourceHome": "https://www.theguardian.com/",
+      "author": "Stephanie Convery and Andrew Messenger",
+      "published": {
+        "iso": "2026-12-27T12:26:39+08:00",
+        "display": "27 December 2026, 12:26 PM HKT",
+        "short": "27 Dec, 12:26 PM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "world",
+      "image": "https://i.guim.co.uk/img/media/3dde6dcea72f3c45119df8c189674e819d73d9c5/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=b0e6772ee8e73a4790fc949de9933dc8",
+      "imageCredit": "The Guardian (feed image)",
+      "video": null,
+      "summarySource": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Elec",
+      "related": []
+    },
+    "israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-a-9dbf3f": {
+      "id": "israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-a-9dbf3f",
+      "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "deck": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's…",
+      "precis": "Israeli protest against new government turns violent as Eisenkot warns against incitement. The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat Read the original at NPR.",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "sourceHome": "https://www.npr.org/",
+      "author": "The Associated Press",
+      "published": {
+        "iso": "2026-12-27T12:25:20+08:00",
+        "display": "27 December 2026, 12:25 PM HKT",
+        "short": "27 Dec, 12:25 PM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "world",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg",
+      "imageCredit": "NPR (feed image)",
+      "video": null,
+      "summarySource": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+      "related": []
+    },
+    "the-church-abandoned-us-kerala-nun-on-her-fight-for-justice-against-cath-fe78ed": {
+      "id": "the-church-abandoned-us-kerala-nun-on-her-fight-for-justice-against-cath-fe78ed",
+      "headline": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+      "deck": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In…",
+      "precis": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop, according to The Guardian. When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. Read the original at The Guardian.",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+      "sourceHome": "https://www.theguardian.com/",
+      "author": "Hannah Ellis-Petersen in Kottayam",
+      "published": {
+        "iso": "2026-12-27T12:00:40+08:00",
+        "display": "27 December 2026, 12:00 PM HKT",
+        "short": "27 Dec, 12:00 PM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "world",
+      "image": "https://i.guim.co.uk/img/media/ef23bb384b1ed8d757085944f98dc5897cdb096b/628_0_3614_2892/master/3614.jpg?width=140&quality=85&auto=format&fit=max&s=39c534282160dd1ef6d9b348137c9d1a",
+      "imageCredit": "The Guardian (feed image)",
+      "video": null,
+      "summarySource": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham",
       "related": []
     },
     "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activity-draws-att-f540fe": {
@@ -204,9 +341,9 @@
       "sourceHome": "https://www.bbc.com/news",
       "author": "",
       "published": {
-        "iso": "2026-12-27T05:21:45+08:00",
-        "display": "27 December 2026, 5:21 AM HKT",
-        "short": "27 Dec, 5:21 AM HKT",
+        "iso": "2026-12-27T10:07:06+08:00",
+        "display": "27 December 2026, 10:07 AM HKT",
+        "short": "27 Dec, 10:07 AM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "world",
@@ -216,523 +353,383 @@
       "summarySource": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "related": []
     },
-    "referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal-2896ac": {
-      "id": "referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal-2896ac",
-      "headline": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-      "deck": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-      "precis": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal, according to BBC News. Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool. Read the original at BBC News.",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-      "sourceHome": "https://www.bbc.com/news",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T05:16:32+08:00",
-        "display": "27 December 2026, 5:16 AM HKT",
-        "short": "27 Dec, 5:16 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "world",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
-      "imageCredit": "BBC News (feed image)",
-      "video": null,
-      "summarySource": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-      "related": [
-        "the-referee-panicked-iraola-critical-over-hull-equaliser-466657",
-        "ngumoha-shines-but-isak-poor-player-ratings-for-hull-v-liverpool-4d0a47"
-      ]
-    },
-    "pro-netanyahu-protesters-clash-with-israeli-police-set-fires-91fe8c": {
-      "id": "pro-netanyahu-protesters-clash-with-israeli-police-set-fires-91fe8c",
-      "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-      "deck": "Israel Police \"will not tolerate public disturbances, unlawful road blockages or any actions that endanger human life,\" a statement from the police said.",
-      "precis": "Pro-Netanyahu protesters clash with Israeli police, set fires, according to CNA. Israel Police \"will not tolerate public disturbances, unlawful road blockages or any actions that endanger human life,\" a statement from the police said. Read the original at CNA.",
+    "wave-of-us-military-aircraft-positioning-near-cuba-report-3f7245": {
+      "id": "wave-of-us-military-aircraft-positioning-near-cuba-report-3f7245",
+      "headline": "Wave of US military aircraft positioning near Cuba: Report",
+      "deck": "The movements came as speculation grew that the United States could launch an operation to oust the communist Cuban government, amid media reports that the White House and…",
+      "precis": "Wave of US military aircraft positioning near Cuba: Report, according to CNA. The movements came as speculation grew that the United States could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action. Read the original at CNA.",
       "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/world/israel-protest-clash-police-set-fire-6737851",
+      "sourceUrl": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
       "sourceHome": "https://www.channelnewsasia.com/",
       "author": "",
       "published": {
-        "iso": "2026-12-27T05:00:49+08:00",
-        "display": "27 December 2026, 5:00 AM HKT",
-        "short": "27 Dec, 5:00 AM HKT",
+        "iso": "2026-12-27T09:42:15+08:00",
+        "display": "27 December 2026, 9:42 AM HKT",
+        "short": "27 Dec, 9:42 AM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "world",
-      "image": "https://dam.mediacorp.sg/image/upload/s--w6oU7QO4--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/APTOPIX_Israel_Protest_76334.jpg?itok=nlt6uocw",
-      "imageCredit": "CNA (feed image)",
-      "video": null,
-      "summarySource": "Israel Police \"will not tolerate public disturbances, unlawful road blockages or any actions that endanger human life,\" a statement from the police said.",
-      "related": []
-    },
-    "crowd-crush-kills-21-people-waiting-for-food-and-christmas-gifts-in-nige-b58b82": {
-      "id": "crowd-crush-kills-21-people-waiting-for-food-and-christmas-gifts-in-nige-b58b82",
-      "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "deck": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "precis": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria, according to BBC News. The incident comes a day after at least 19 people died in similar incidents in southern Nigeria. Read the original at BBC News.",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-      "sourceHome": "https://www.bbc.com/news",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T04:45:16+08:00",
-        "display": "27 December 2026, 4:45 AM HKT",
-        "short": "27 Dec, 4:45 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "world",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-      "imageCredit": "BBC News (feed image)",
-      "video": {
-        "youtubeId": "SljOjC-VcTg",
-        "channel": "BBC News",
-        "title": "Russia strikes Kyiv as Christmas ceasefire ends. #Ukraine #Kyiv #Russia #BBCNews",
-        "watchUrl": "https://www.youtube.com/watch?v=SljOjC-VcTg",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/SljOjC-VcTg",
-        "poster": "https://i.ytimg.com/vi/SljOjC-VcTg/hqdefault.jpg"
-      },
-      "summarySource": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "related": [
-        "20-women-killed-in-second-nigeria-stampede-during-christmas-food-distrib-0c5720"
-      ]
-    },
-    "israeli-military-says-it-struck-senior-hezbollah-member-4210dd": {
-      "id": "israeli-military-says-it-struck-senior-hezbollah-member-4210dd",
-      "headline": "Israeli military says it struck senior Hezbollah member",
-      "deck": "The strike is the closest to Beirut since a US-brokered Israel-Lebanon ceasefire in June, with no immediate casualty reports.",
-      "precis": "Israeli military says it struck senior Hezbollah member. The strike is the closest to Beirut since a US-brokered Israel-Lebanon ceasefire in June, with no immediate casualty reports. Read the original at CNA.",
-      "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
-      "sourceHome": "https://www.channelnewsasia.com/",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T04:43:34+08:00",
-        "display": "27 December 2026, 4:43 AM HKT",
-        "short": "27 Dec, 4:43 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "world",
-      "image": "https://dam.mediacorp.sg/image/upload/s--wPiDkgue--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/27/afp-20261226-e3ff9cq-v2-highres-lebanonisraelconflicthezbollah.jpg?itok=hI6gynHh",
+      "image": "https://dam.mediacorp.sg/image/upload/s--iTyeG3tm--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/27/afp-20261226-e3fb7ct-v2-highres-uscubatensions.jpg?itok=3ngglbx9",
       "imageCredit": "CNA (feed image)",
       "video": {
-        "youtubeId": "kS5Y6B5LJIg",
-        "channel": "Al Jazeera English",
-        "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-        "watchUrl": "https://www.youtube.com/watch?v=kS5Y6B5LJIg",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/kS5Y6B5LJIg",
-        "poster": "https://i.ytimg.com/vi/kS5Y6B5LJIg/hqdefault.jpg"
+        "youtubeId": "t4v_t53g6Ys",
+        "channel": "Sky News",
+        "title": "Is Trump getting ready to attack Cuba?",
+        "watchUrl": "https://www.youtube.com/watch?v=t4v_t53g6Ys",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/t4v_t53g6Ys",
+        "poster": "https://i.ytimg.com/vi/t4v_t53g6Ys/hqdefault.jpg"
       },
-      "summarySource": "The strike is the closest to Beirut since a US-brokered Israel-Lebanon ceasefire in June, with no immediate casualty reports.",
+      "summarySource": "The movements came as speculation grew that the United States could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action.",
       "related": []
     },
-    "russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-d4f0c6": {
-      "id": "russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-d4f0c6",
-      "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "deck": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said.",
-      "precis": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends, according to France 24. Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike. Read the original at France 24.",
-      "source": "France 24",
-      "sourceUrl": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-      "sourceHome": "https://www.france24.com/en/",
-      "author": "FRANCE 24",
+    "us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been-7aad5f": {
+      "id": "us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been-7aad5f",
+      "headline": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "deck": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+      "precis": "US ambassador says Cuba is the ‘most isolated’ it has ever been. US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’. Read the original at Al Jazeera.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "sourceHome": "https://www.aljazeera.com/",
+      "author": "",
       "published": {
-        "iso": "2026-12-27T05:11:33+08:00",
-        "display": "27 December 2026, 5:11 AM HKT",
-        "short": "27 Dec, 5:11 AM HKT",
+        "iso": "2026-12-27T13:06:12+08:00",
+        "display": "27 December 2026, 1:06 PM HKT",
+        "short": "27 Dec, 1:06 PM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "world",
-      "image": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg",
-      "imageCredit": "France 24 (feed image)",
+      "image": null,
+      "imageCredit": "",
       "video": {
-        "youtubeId": "SljOjC-VcTg",
-        "channel": "BBC News",
-        "title": "Russia strikes Kyiv as Christmas ceasefire ends. #Ukraine #Kyiv #Russia #BBCNews",
-        "watchUrl": "https://www.youtube.com/watch?v=SljOjC-VcTg",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/SljOjC-VcTg",
-        "poster": "https://i.ytimg.com/vi/SljOjC-VcTg/hqdefault.jpg"
+        "youtubeId": "dnpWhKFnogc",
+        "channel": "Sky News",
+        "title": "Is Trump getting ready to attack Cuba?",
+        "watchUrl": "https://www.youtube.com/watch?v=dnpWhKFnogc",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/dnpWhKFnogc",
+        "poster": "https://i.ytimg.com/vi/dnpWhKFnogc/hqdefault.jpg"
       },
-      "summarySource": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
-      "related": [
-        "israeli-strikes-in-gaza-kill-nine-including-child-hamas-media-reports-a-69c03b"
-      ]
-    },
-    "ngumoha-shines-but-isak-poor-player-ratings-for-hull-v-liverpool-4d0a47": {
-      "id": "ngumoha-shines-but-isak-poor-player-ratings-for-hull-v-liverpool-4d0a47",
-      "headline": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "deck": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "precis": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool, according to BBC News. How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League. Read the original at BBC News.",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
-      "sourceHome": "https://www.bbc.com/news",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T03:34:43+08:00",
-        "display": "27 December 2026, 3:34 AM HKT",
-        "short": "27 Dec, 3:34 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "world",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
-      "imageCredit": "BBC News (feed image)",
-      "video": null,
-      "summarySource": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "related": [
-        "referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal-2896ac",
-        "cool-haaland-hapless-donnarumma-newcastle-v-man-city-player-ratings-38d021"
-      ]
-    },
-    "israeli-strikes-in-gaza-kill-nine-including-child-hamas-media-reports-a-69c03b": {
-      "id": "israeli-strikes-in-gaza-kill-nine-including-child-hamas-media-reports-a-69c03b",
-      "headline": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
-      "deck": "Mahmoud Basal, spokesperson for the Civil Defence, said there were \"possibly more than five targeting operations since the early hours\" and that a child was among those killed.",
-      "precis": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed, according to CNA. Mahmoud Basal, spokesperson for the Civil Defence, said there were \"possibly more than five targeting operations since the early hours\" and that a child was among those killed. Read the original at CNA.",
-      "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801",
-      "sourceHome": "https://www.channelnewsasia.com/",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T03:14:09+08:00",
-        "display": "27 December 2026, 3:14 AM HKT",
-        "short": "27 Dec, 3:14 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "world",
-      "image": "https://dam.mediacorp.sg/image/upload/s--_513wF0d--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-26T142517Z_1_LYNXMPEMBP07G_RTROPTP_3_ISRAEL-PALESTINIANS-GAZA.JPG?itok=vmxz6xjx",
-      "imageCredit": "CNA (feed image)",
-      "video": null,
-      "summarySource": "Mahmoud Basal, spokesperson for the Civil Defence, said there were \"possibly more than five targeting operations since the early hours\" and that a child was among those killed.",
-      "related": [
-        "russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-d4f0c6"
-      ]
-    },
-    "turkey-put-hamas-chief-under-protection-over-israel-assassination-fears-6f31c0": {
-      "id": "turkey-put-hamas-chief-under-protection-over-israel-assassination-fears-6f31c0",
-      "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "deck": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "precis": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC, according to BBC News. The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. Read the original at BBC News.",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-      "sourceHome": "https://www.bbc.com/news",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T03:03:59+08:00",
-        "display": "27 December 2026, 3:03 AM HKT",
-        "short": "27 Dec, 3:03 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "world",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-      "imageCredit": "BBC News (feed image)",
-      "video": null,
-      "summarySource": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "summarySource": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
       "related": []
     },
-    "can-ai-topple-live-action-china-leads-the-trend-as-microdramas-captivate-287c93": {
-      "id": "can-ai-topple-live-action-china-leads-the-trend-as-microdramas-captivate-287c93",
-      "headline": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
-      "deck": "Having spent nearly two decades in the entertainment industry, veteran producer Xu Guodong thought he knew a runaway hit when he saw it.",
-      "precis": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences, according to South China Morning Post. Having spent nearly two decades in the entertainment industry, veteran producer Xu Guodong thought he knew a runaway hit when he saw it. He had waited almost six months to cast top actors for a live-action microdrama, which went on to draw more than 1 billion views and win an industry award in September – yet on the platform where it streamed, it still trailed shows generated by artificial intelligence in popularity. Read the original at South China Morning Post.",
+    "charity-calls-for-better-mental-health-support-for-ethnic-minority-hongk-52ef54": {
+      "id": "charity-calls-for-better-mental-health-support-for-ethnic-minority-hongk-52ef54",
+      "headline": "Charity calls for better mental health support for ethnic minority Hongkongers",
+      "deck": "Growing up in Hong Kong, Aisha* struggled with self-doubt and insecurity about her cultural identity and sometimes had suicidal thoughts.",
+      "precis": "Charity calls for better mental health support for ethnic minority Hongkongers, according to South China Morning Post. Growing up in Hong Kong, Aisha* struggled with self-doubt and insecurity about her cultural identity and sometimes had suicidal thoughts. A third-generation Pakistani Hongkonger whose grandfather served in the police force, the 20-year-old faced discrimination from an early age despite being born in the city and speaking fluent Cantonese. Read the original at South China Morning Post.",
       "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/society/article/3379428/charity-calls-better-mental-health-support-ethnic-minority-hongkongers",
       "sourceHome": "https://www.scmp.com/",
-      "author": "Alice Li,He Huifeng",
+      "author": "Connor Mycroft",
       "published": {
-        "iso": "2026-12-27T06:00:10+08:00",
-        "display": "27 December 2026, 6:00 AM HKT",
-        "short": "27 Dec, 6:00 AM HKT",
+        "iso": "2026-12-27T12:00:11+08:00",
+        "display": "27 December 2026, 12:00 PM HKT",
+        "short": "27 Dec, 12:00 PM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "hong-kong",
       "image": null,
       "imageCredit": "",
       "video": null,
-      "summarySource": "Having spent nearly two decades in the entertainment industry, veteran producer Xu Guodong thought he knew a runaway hit when he saw it. He had waited almost six months to cast top actors for a live-action microdrama, which went on to draw more than 1 billion views and win an industry award in September – yet on the platform where it streamed, it still trailed shows generated by artificial intelli",
-      "related": [
-        "global-competition-for-share-of-china-s-glp-1-market-set-to-heat-up-in-2-4b3dec"
-      ]
-    },
-    "israel-s-new-pm-warns-against-incitement-as-anti-government-protest-turn-8778c7": {
-      "id": "israel-s-new-pm-warns-against-incitement-as-anti-government-protest-turn-8778c7",
-      "headline": "Israel’s new PM warns against incitement as anti-government protest turns violent",
-      "deck": "Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against…",
-      "precis": "Israel’s new PM warns against incitement as anti-government protest turns violent. Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “plotting murder”. The sometimes violent demonstrations against Prime Minister Gadi Eisenkot’s government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to... Read the original at South China Morning Post.",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
-      "sourceHome": "https://www.scmp.com/",
-      "author": "Associated Press",
-      "published": {
-        "iso": "2026-12-27T05:43:38+08:00",
-        "display": "27 December 2026, 5:43 AM HKT",
-        "short": "27 Dec, 5:43 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": null,
-      "imageCredit": "",
-      "video": null,
-      "summarySource": "Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “plotting murder”. The sometimes violent demonstrations against Prime Minister Gadi Eisenkot’s government have included s",
+      "summarySource": "Growing up in Hong Kong, Aisha* struggled with self-doubt and insecurity about her cultural identity and sometimes had suicidal thoughts. A third-generation Pakistani Hongkonger whose grandfather served in the police force, the 20-year-old faced discrimination from an early age despite being born in the city and speaking fluent Cantonese. As the only Pakistani student at her primary school, classm",
       "related": []
     },
-    "the-clock-is-ticking-for-western-tech-to-lock-in-a-stake-in-china-s-futu-c59632": {
-      "id": "the-clock-is-ticking-for-western-tech-to-lock-in-a-stake-in-china-s-futu-c59632",
-      "headline": "The clock is ticking for Western tech to lock in a stake in China’s future",
-      "deck": "At the recent Zhuhai air show, China displayed the C919 and models of the developing C929, alongside the domestic engines designed for them: the CJ-1000A and the more powerful…",
-      "precis": "The clock is ticking for Western tech to lock in a stake in China’s future. At the recent Zhuhai air show, China displayed the C919 and models of the developing C929, alongside the domestic engines designed for them: the CJ-1000A and the more powerful CJ-2000 series. The same period saw intensified US debates over further restrictions on advanced chips and Nvidia’s access to the Chinese market, even as Chinese companies continued to gain share in domestic artificial intelligence (AI) accelerators. Read the original at South China Morning Post.",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/opinion/china-opinion/article/3379037/clock-ticking-western-tech-lock-stake-chinas-future",
-      "sourceHome": "https://www.scmp.com/",
-      "author": "Zhengxu Wang",
-      "published": {
-        "iso": "2026-12-27T05:30:06+08:00",
-        "display": "27 December 2026, 5:30 AM HKT",
-        "short": "27 Dec, 5:30 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": null,
-      "imageCredit": "",
-      "video": null,
-      "summarySource": "At the recent Zhuhai air show, China displayed the C919 and models of the developing C929, alongside the domestic engines designed for them: the CJ-1000A and the more powerful CJ-2000 series. The same period saw intensified US debates over further restrictions on advanced chips and Nvidia’s access to the Chinese market, even as Chinese companies continued to gain share in domestic artificial intel",
-      "related": []
-    },
-    "man-kills-4-including-3-children-in-florida-stabbing-afd3ed": {
-      "id": "man-kills-4-including-3-children-in-florida-stabbing-afd3ed",
-      "headline": "Man kills 4, including 3 children, in Florida stabbing",
-      "deck": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself, police said.",
-      "precis": "Man kills 4, including 3 children, in Florida stabbing, according to South China Morning Post. A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself, police said. Two other children survived and are being treated at a hospital. Read the original at South China Morning Post.",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
-      "sourceHome": "https://www.scmp.com/",
-      "author": "Associated Press",
-      "published": {
-        "iso": "2026-12-27T04:24:59+08:00",
-        "display": "27 December 2026, 4:24 AM HKT",
-        "short": "27 Dec, 4:24 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": null,
-      "imageCredit": "",
-      "video": null,
-      "summarySource": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself, police said. Two other children survived and are being treated at a hospital. The man also survived what police said were self-inflicted stab wounds and remains at a hospital. St Petersburg Assistant Police Chief Mike Kovacsev told local media at the scene that the man called the",
-      "related": []
-    },
-    "north-korean-leader-kim-jong-un-opens-ski-resort-as-daughter-hits-slopes-85787b": {
-      "id": "north-korean-leader-kim-jong-un-opens-ski-resort-as-daughter-hits-slopes-85787b",
-      "headline": "North Korean leader Kim Jong Un opens ski resort as daughter hits slopes",
-      "deck": "The isolated country has been stepping up efforts to develop its tourist destinations as it seeks to secure new sources […]",
-      "precis": "North Korean leader Kim Jong Un opens ski resort as daughter hits slopes, according to Hong Kong Free Press. North Korean leader Kim Jong Un celebrated the opening of a new ski resort near the country’s border with China, state media said Saturday, with his teenage daughter seen skiing down one of its slopes. The isolated country has been stepping up efforts to develop its tourist destinations as it seeks to secure new sources […] Read the original at Hong Kong Free Press.",
+    "breaking-the-fall-how-two-hong-kong-stuntmen-survive-a-fading-soundstage-dbd142": {
+      "id": "breaking-the-fall-how-two-hong-kong-stuntmen-survive-a-fading-soundstage-dbd142",
+      "headline": "Breaking the fall: How two Hong Kong stuntmen survive a fading soundstage",
+      "deck": "In 1999, Hong Kong stuntman Tang Sui Wa was 16 when he fired punches and sliced the air with knives in a training room at the headquarters of Hong Kong’s largest broadcaster TVB.",
+      "precis": "Breaking the fall: How two Hong Kong stuntmen survive a fading soundstage, according to Hong Kong Free Press. In 1999, Hong Kong stuntman Tang Sui Wa was 16 when he fired punches and sliced the air with knives in a training room at the headquarters of Hong Kong’s largest broadcaster TVB. For three months, the thuds of bodies hitting mats and sour tang of sweat filled the room, where TVB’s fifth cohort of […] Read the original at Hong Kong Free Press.",
       "source": "Hong Kong Free Press",
-      "sourceUrl": "https://hongkongfp.com/2026/12/26/north-korean-leader-kim-jong-un-opens-ski-resort-as-daughter-hits-slopes/",
+      "sourceUrl": "https://hongkongfp.com/2026/12/27/breaking-the-fall-how-two-hong-kong-stuntmen-survive-a-fading-soundstage/",
       "sourceHome": "https://hongkongfp.com/",
-      "author": "AFP",
+      "author": "Savanna Tai",
       "published": {
-        "iso": "2026-12-26T13:20:44+08:00",
-        "display": "26 December 2026, 1:20 PM HKT",
-        "short": "26 Dec, 1:20 PM HKT",
-        "folio": "Saturday, 26 December 2026"
+        "iso": "2026-12-27T08:40:00+08:00",
+        "display": "27 December 2026, 8:40 AM HKT",
+        "short": "27 Dec, 8:40 AM HKT",
+        "folio": "Sunday, 27 December 2026"
       },
       "desk": "hong-kong",
-      "image": "https://hongkongfp.com/wp-content/uploads/2026/12/Kim-ski-1024x576.jpg",
+      "image": "https://hongkongfp.com/wp-content/uploads/2026/10/Stuntmen-1024x576.jpg",
       "imageCredit": "Hong Kong Free Press (feed image)",
       "video": null,
-      "summarySource": "North Korean leader Kim Jong Un celebrated the opening of a new ski resort near the country’s border with China, state media said Saturday, with his teenage daughter seen skiing down one of its slopes. The isolated country has been stepping up efforts to develop its tourist destinations as it seeks to secure new sources […]",
-      "related": []
+      "summarySource": "In 1999, Hong Kong stuntman Tang Sui Wa was 16 when he fired punches and sliced the air with knives in a training room at the headquarters of Hong Kong’s largest broadcaster TVB. For three months, the thuds of bodies hitting mats and sour tang of sweat filled the room, where TVB’s fifth cohort of […]",
+      "related": [
+        "hong-kong-s-livi-bank-suspends-fps-transfers-on-app-after-detecting-unus-ba6320",
+        "hong-kong-must-adopt-bottom-line-thinking-to-weather-global-risks-paul-c-55219d",
+        "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f",
+        "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7"
+      ]
     },
-    "marriage-equality-aligns-with-asian-family-values-not-western-imports-9bdd8d": {
-      "id": "marriage-equality-aligns-with-asian-family-values-not-western-imports-9bdd8d",
-      "headline": "Marriage equality aligns with Asian family values, not Western imports",
-      "deck": "Across Asia, we have witnessed meaningful progress in LGBTQ+ inclusion over the past decade.",
-      "precis": "Marriage equality aligns with Asian family values, not Western imports, according to Hong Kong Free Press. Across Asia, we have witnessed meaningful progress in LGBTQ+ inclusion over the past decade. From marriage equality in Taiwan, Nepal and Thailand to the decriminalisation of same-sex intimacy in Singapore, societies across the region are moving forward. Read the original at Hong Kong Free Press.",
-      "source": "Hong Kong Free Press",
-      "sourceUrl": "https://hongkongfp.com/2026/12/26/marriage-equality-aligns-with-asian-family-values-not-western-imports/",
-      "sourceHome": "https://hongkongfp.com/",
-      "author": "Jerome Yau",
+    "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f": {
+      "id": "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f",
+      "headline": "Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive",
+      "deck": "This article was first published on December 28, 2006.",
+      "precis": "Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive, according to South China Morning Post. This article was first published on December 28, 2006. Cyberspace chaos leaves region reeling By SCMP reporters People across the region were yesterday starkly faced with the answer to the question they have been asking since a vast and little-under-stood network of computers took over their daily lives: what would we do without the internet? Read the original at South China Morning Post.",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/society/article/3377411/hong-kong-hit-internet-outage-after-2006-taiwan-earthquake-scmp-archive",
+      "sourceHome": "https://www.scmp.com/",
+      "author": "SCMP",
       "published": {
-        "iso": "2026-12-26T11:00:00+08:00",
-        "display": "26 December 2026, 11:00 AM HKT",
-        "short": "26 Dec, 11:00 AM HKT",
-        "folio": "Saturday, 26 December 2026"
+        "iso": "2026-12-27T12:15:06+08:00",
+        "display": "27 December 2026, 12:15 PM HKT",
+        "short": "27 Dec, 12:15 PM HKT",
+        "folio": "Sunday, 27 December 2026"
       },
       "desk": "hong-kong",
-      "image": "https://hongkongfp.com/wp-content/uploads/2026/12/LGBT-1024x576.jpg",
-      "imageCredit": "Hong Kong Free Press (feed image)",
+      "image": null,
+      "imageCredit": "",
       "video": null,
-      "summarySource": "Across Asia, we have witnessed meaningful progress in LGBTQ+ inclusion over the past decade. From marriage equality in Taiwan, Nepal and Thailand to the decriminalisation of same-sex intimacy in Singapore, societies across the region are moving forward. Here in Hong Kong, our courts have affirmed important rights of same-sex couples in areas including public housing, […]",
+      "summarySource": "This article was first published on December 28, 2006. Cyberspace chaos leaves region reeling By SCMP reporters People across the region were yesterday starkly faced with the answer to the question they have been asking since a vast and little-under-stood network of computers took over their daily lives: what would we do without the internet? And as users in Hong Kong, Taiwan and the mainland stru",
+      "related": [
+        "hong-kong-s-livi-bank-suspends-fps-transfers-on-app-after-detecting-unus-ba6320",
+        "hong-kong-must-adopt-bottom-line-thinking-to-weather-global-risks-paul-c-55219d",
+        "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7",
+        "can-hong-kong-s-drone-shows-scale-new-heights-with-end-of-symphony-of-li-4630ec"
+      ]
+    },
+    "hong-kong-must-adopt-bottom-line-thinking-to-weather-global-risks-paul-c-55219d": {
+      "id": "hong-kong-must-adopt-bottom-line-thinking-to-weather-global-risks-paul-c-55219d",
+      "headline": "Hong Kong must adopt ‘bottom-line thinking’ to weather global risks: Paul Chan",
+      "deck": "Hong Kong must prepare and adopt “bottom-line thinking” to cope with possible risks and weather a volatile global economic environment, despite strong economic growth in 2026,…",
+      "precis": "Hong Kong must adopt ‘bottom-line thinking’ to weather global risks: Paul Chan, according to South China Morning Post. Hong Kong must prepare and adopt “bottom-line thinking” to cope with possible risks and weather a volatile global economic environment, despite strong economic growth in 2026, the city’s finance chief has warned. Financial Secretary Paul Chan Mo-po also pledged to capitalise on the city’s strengths under the “one country, two systems” governing principle to further reinforce its roles as a “superconnector” and “super value-adder”. Read the original at South China Morning Post.",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379436/hong-kong-must-adopt-bottom-line-thinking-weather-global-risks-paul-chan",
+      "sourceHome": "https://www.scmp.com/",
+      "author": "Ng Kang-chung",
+      "published": {
+        "iso": "2026-12-27T12:31:45+08:00",
+        "display": "27 December 2026, 12:31 PM HKT",
+        "short": "27 Dec, 12:31 PM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": null,
+      "imageCredit": "",
+      "video": null,
+      "summarySource": "Hong Kong must prepare and adopt “bottom-line thinking” to cope with possible risks and weather a volatile global economic environment, despite strong economic growth in 2026, the city’s finance chief has warned. Financial Secretary Paul Chan Mo-po also pledged to capitalise on the city’s strengths under the “one country, two systems” governing principle to further reinforce its roles as a “superc",
+      "related": [
+        "hong-kong-s-livi-bank-suspends-fps-transfers-on-app-after-detecting-unus-ba6320",
+        "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f",
+        "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7",
+        "can-hong-kong-s-drone-shows-scale-new-heights-with-end-of-symphony-of-li-4630ec"
+      ]
+    },
+    "hong-kong-s-livi-bank-suspends-fps-transfers-on-app-after-detecting-unus-ba6320": {
+      "id": "hong-kong-s-livi-bank-suspends-fps-transfers-on-app-after-detecting-unus-ba6320",
+      "headline": "Hong Kong’s Livi Bank suspends FPS transfers on app after detecting ‘unusual activity’",
+      "deck": "Faster Payment System (FPS) services remain suspended for customers of Hong Kong virtual bank Livi Bank after it flagged unusual activity on its app, without saying when they…",
+      "precis": "Hong Kong’s Livi Bank suspends FPS transfers on app after detecting ‘unusual activity’, according to South China Morning Post. Faster Payment System (FPS) services remain suspended for customers of Hong Kong virtual bank Livi Bank after it flagged unusual activity on its app, without saying when they will resume. Livi Bank, which is backed by Bank of China (Hong Kong), said on Saturday that it had identified “limited unusual activity” on its app the previous day but had not detected any unauthorised transactions. Read the original at South China Morning Post.",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/society/article/3379431/hong-kongs-livi-bank-suspends-fps-transfers-app-after-detecting-unusual-activity",
+      "sourceHome": "https://www.scmp.com/",
+      "author": "Lo Hoi-ying",
+      "published": {
+        "iso": "2026-12-27T11:46:10+08:00",
+        "display": "27 December 2026, 11:46 AM HKT",
+        "short": "27 Dec, 11:46 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": null,
+      "imageCredit": "",
+      "video": null,
+      "summarySource": "Faster Payment System (FPS) services remain suspended for customers of Hong Kong virtual bank Livi Bank after it flagged unusual activity on its app, without saying when they will resume. Livi Bank, which is backed by Bank of China (Hong Kong), said on Saturday that it had identified “limited unusual activity” on its app the previous day but had not detected any unauthorised transactions. It apolo",
+      "related": [
+        "hong-kong-must-adopt-bottom-line-thinking-to-weather-global-risks-paul-c-55219d",
+        "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f",
+        "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7",
+        "can-hong-kong-s-drone-shows-scale-new-heights-with-end-of-symphony-of-li-4630ec"
+      ]
+    },
+    "can-hong-kong-s-drone-shows-scale-new-heights-with-end-of-symphony-of-li-4630ec": {
+      "id": "can-hong-kong-s-drone-shows-scale-new-heights-with-end-of-symphony-of-li-4630ec",
+      "headline": "Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’?",
+      "deck": "The end of Hong Kong’s “A Symphony of Lights” show at Victoria Harbour presents an opportunity for drone shows to take off as part of the city’s tourism drive, analysts have…",
+      "precis": "Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’? The end of Hong Kong’s “A Symphony of Lights” show at Victoria Harbour presents an opportunity for drone shows to take off as part of the city’s tourism drive, analysts have said, as the annual number of drone show applications this year rose by more than 50 per cent and several such events are planned for the first three months of 2027. Figures obtained by the South China Morning Post showed the Civil Aviation Department granted 55 drone show permissions in 2026 – 53 per cent more than the 36... Read the original at South China Morning Post.",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379383/can-hong-kongs-drone-shows-scale-new-heights-end-symphony-lights",
+      "sourceHome": "https://www.scmp.com/",
+      "author": "Cannix Yau",
+      "published": {
+        "iso": "2026-12-27T09:00:11+08:00",
+        "display": "27 December 2026, 9:00 AM HKT",
+        "short": "27 Dec, 9:00 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": null,
+      "imageCredit": "",
+      "video": null,
+      "summarySource": "The end of Hong Kong’s “A Symphony of Lights” show at Victoria Harbour presents an opportunity for drone shows to take off as part of the city’s tourism drive, analysts have said, as the annual number of drone show applications this year rose by more than 50 per cent and several such events are planned for the first three months of 2027. Figures obtained by the South China Morning Post showed the ",
+      "related": [
+        "hong-kong-s-livi-bank-suspends-fps-transfers-on-app-after-detecting-unus-ba6320",
+        "hong-kong-must-adopt-bottom-line-thinking-to-weather-global-risks-paul-c-55219d",
+        "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f",
+        "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7"
+      ]
+    },
+    "japan-automakers-to-roll-out-ai-powered-driving-systems-235e9b": {
+      "id": "japan-automakers-to-roll-out-ai-powered-driving-systems-235e9b",
+      "headline": "Japan automakers to roll out AI-powered driving systems",
+      "deck": "Although drivers will remain responsible for operating the vehicle, the systems will allow hands-free driving even on regular roads.",
+      "precis": "Japan automakers to roll out AI-powered driving systems, according to The Japan Times. Although drivers will remain responsible for operating the vehicle, the systems will allow hands-free driving even on regular roads. Read the original at The Japan Times.",
+      "source": "The Japan Times",
+      "sourceUrl": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
+      "sourceHome": "https://www.japantimes.co.jp/",
+      "author": "",
+      "published": {
+        "iso": "2026-12-27T13:10:00+08:00",
+        "display": "27 December 2026, 1:10 PM HKT",
+        "short": "27 Dec, 1:10 PM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/thumbs/400x400/581303.jpg",
+      "imageCredit": "The Japan Times (feed image)",
+      "video": null,
+      "summarySource": "Although drivers will remain responsible for operating the vehicle, the systems will allow hands-free driving even on regular roads.",
       "related": []
     },
-    "20-women-killed-in-second-nigeria-stampede-during-christmas-food-distrib-0c5720": {
-      "id": "20-women-killed-in-second-nigeria-stampede-during-christmas-food-distrib-0c5720",
-      "headline": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
-      "deck": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday.",
-      "precis": "20 women killed in second Nigeria stampede during Christmas food distribution: officials, according to South China Morning Post. A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of the state government where locals were gathered to receive a food handout. Read the original at South China Morning Post.",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
-      "sourceHome": "https://www.scmp.com/",
-      "author": "Associated Press",
+    "mizuho-seeks-to-bring-more-u-s-stock-deals-to-japan-households-548bb7": {
+      "id": "mizuho-seeks-to-bring-more-u-s-stock-deals-to-japan-households-548bb7",
+      "headline": "Mizuho seeks to bring more U.S. stock deals to Japan households",
+      "deck": "The bank is look to build on its success as lead manager for the local tranches of blockbuster initial public offerings by Anthropic and SpaceX.",
+      "precis": "Mizuho seeks to bring more U.S. stock deals to Japan households, according to The Japan Times. The bank is look to build on its success as lead manager for the local tranches of blockbuster initial public offerings by Anthropic and SpaceX. Read the original at The Japan Times.",
+      "source": "The Japan Times",
+      "sourceUrl": "https://www.japantimes.co.jp/business/2026/12/27/companies/mizuho-securities-us-stock-deals-japan/",
+      "sourceHome": "https://www.japantimes.co.jp/",
+      "author": "Yasutaka Tamura,Ryo Horiuchi",
       "published": {
-        "iso": "2026-12-27T03:56:06+08:00",
-        "display": "27 December 2026, 3:56 AM HKT",
-        "short": "27 Dec, 3:56 AM HKT",
+        "iso": "2026-12-27T12:14:00+08:00",
+        "display": "27 December 2026, 12:14 PM HKT",
+        "short": "27 Dec, 12:14 PM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/thumbs/400x400/581280.jpg",
+      "imageCredit": "The Japan Times (feed image)",
+      "video": null,
+      "summarySource": "The bank is look to build on its success as lead manager for the local tranches of blockbuster initial public offerings by Anthropic and SpaceX.",
+      "related": []
+    },
+    "japan-agrees-to-57-spending-hike-for-hosting-u-s-troops-cf8e84": {
+      "id": "japan-agrees-to-57-spending-hike-for-hosting-u-s-troops-cf8e84",
+      "headline": "Japan agrees to 57% spending hike for hosting U.S. troops",
+      "deck": "Facing pressure from the White House, Tokyo has agreed to hike spending to a record ¥1.66 trillion for five years from fiscal 2027.",
+      "precis": "Japan agrees to 57% spending hike for hosting U.S. troops, according to The Japan Times. Facing pressure from the White House, Tokyo has agreed to hike spending to a record ¥1.66 trillion for five years from fiscal 2027. Read the original at The Japan Times.",
+      "source": "The Japan Times",
+      "sourceUrl": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
+      "sourceHome": "https://www.japantimes.co.jp/",
+      "author": "Jesse Johnson",
+      "published": {
+        "iso": "2026-12-27T09:55:00+08:00",
+        "display": "27 December 2026, 9:55 AM HKT",
+        "short": "27 Dec, 9:55 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/thumbs/400x400/581229.jpg",
+      "imageCredit": "The Japan Times (feed image)",
+      "video": null,
+      "summarySource": "Facing pressure from the White House, Tokyo has agreed to hike spending to a record ¥1.66 trillion for five years from fiscal 2027.",
+      "related": []
+    },
+    "trumpian-turmoil-will-continue-into-2027-641940": {
+      "id": "trumpian-turmoil-will-continue-into-2027-641940",
+      "headline": "Trumpian turmoil will continue into 2027",
+      "deck": "With a person as mercurial as U.S.",
+      "precis": "Trumpian turmoil will continue into 2027. With a person as mercurial as U.S. President Donald Trump, nothing about his behavior is easy to predict. Read the original at The Japan Times.",
+      "source": "The Japan Times",
+      "sourceUrl": "https://www.japantimes.co.jp/commentary/2026/12/27/world/trump-turmoil-continue/",
+      "sourceHome": "https://www.japantimes.co.jp/",
+      "author": "Joseph E. Stiglitz",
+      "published": {
+        "iso": "2026-12-27T11:06:00+08:00",
+        "display": "27 December 2026, 11:06 AM HKT",
+        "short": "27 Dec, 11:06 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/thumbs/400x400/578465.jpg",
+      "imageCredit": "The Japan Times (feed image)",
+      "video": null,
+      "summarySource": "With a person as mercurial as U.S. President Donald Trump, nothing about his behavior is easy to predict.",
+      "related": []
+    },
+    "yayoi-kusama-was-in-a-league-of-her-own-who-comes-next-d12781": {
+      "id": "yayoi-kusama-was-in-a-league-of-her-own-who-comes-next-d12781",
+      "headline": "Yayoi Kusama was in a league of her own. Who comes next?",
+      "deck": "Japan's art scene was in a comfortable lull for most of the year, but the upset came in the second half of 2026.",
+      "precis": "Yayoi Kusama was in a league of her own. Who comes next? Japan's art scene was in a comfortable lull for most of the year, but the upset came in the second half of 2026. Read the original at The Japan Times.",
+      "source": "The Japan Times",
+      "sourceUrl": "https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/",
+      "sourceHome": "https://www.japantimes.co.jp/",
+      "author": "Zoria Petkoska",
+      "published": {
+        "iso": "2026-12-27T11:02:00+08:00",
+        "display": "27 December 2026, 11:02 AM HKT",
+        "short": "27 Dec, 11:02 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581179.jpg",
+      "imageCredit": "The Japan Times (feed image)",
+      "video": null,
+      "summarySource": "Japan's art scene was in a comfortable lull for most of the year, but the upset came in the second half of 2026.",
+      "related": []
+    },
+    "pharmacy-scheme-offers-closer-care-f294f8": {
+      "id": "pharmacy-scheme-offers-closer-care-f294f8",
+      "headline": "Pharmacy scheme offers closer care",
+      "deck": "For many patients with chronic illnesses, carrying home a large bag of medication after a medical appointment and figuring out how to store and take every pill properly can be…",
+      "precis": "Pharmacy scheme offers closer care, according to news.gov.hk. For many patients with chronic illnesses, carrying home a large bag of medication after a medical appointment and figuring out how to store and take every pill properly can be a daunting task. To make medication dispensing more convenient and deliver personalised pharmaceutical care for better chronic disease management, the Government has begun rolling out a new Community Pharmacy Programme . Read the original at news.gov.hk.",
+      "source": "news.gov.hk",
+      "sourceUrl": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_115913_458.html",
+      "sourceHome": "https://www.news.gov.hk/eng/",
+      "author": "",
+      "published": {
+        "iso": "2026-12-27T00:00:00+08:00",
+        "display": "27 December 2026, 12:00 AM HKT",
+        "short": "27 Dec, 12:00 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "hong-kong",
+      "image": "https://www.news.gov.hk/eng/2026/12/20261224/20261224_115913_458/images/20261224125709354.JPG",
+      "imageCredit": "news.gov.hk (feed image)",
+      "video": null,
+      "summarySource": "For many patients with chronic illnesses, carrying home a large bag of medication after a medical appointment and figuring out how to store and take every pill properly can be a daunting task. To make medication dispensing more convenient and deliver personalised pharmaceutical care for better chronic disease management, the Government has begun rolling out a new Community Pharmacy Programme . The",
+      "related": []
+    },
+    "israel-says-it-killed-hezbollah-chief-of-staff-in-lebanon-6a569d": {
+      "id": "israel-says-it-killed-hezbollah-chief-of-staff-in-lebanon-6a569d",
+      "headline": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "deck": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon.",
+      "precis": "Israel says it killed Hezbollah chief of staff in Lebanon. The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. Read the original at South China Morning Post.",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "sourceHome": "https://www.scmp.com/",
+      "author": "Agencies",
+      "published": {
+        "iso": "2026-12-27T06:40:34+08:00",
+        "display": "27 December 2026, 6:40 AM HKT",
+        "short": "27 Dec, 6:40 AM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "hong-kong",
       "image": null,
       "imageCredit": "",
       "video": {
-        "youtubeId": "BFmuWKVMYNo",
-        "channel": "FRANCE 24 English",
-        "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends • FRANCE 24 English",
-        "watchUrl": "https://www.youtube.com/watch?v=BFmuWKVMYNo",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/BFmuWKVMYNo",
-        "poster": "https://i.ytimg.com/vi/BFmuWKVMYNo/hqdefault.jpg"
+        "youtubeId": "xPdUCxU-Pn4",
+        "channel": "Associated Press",
+        "title": "Israel says it struck a Hezbollah official in the Mount Lebanon area near Beirut",
+        "watchUrl": "https://www.youtube.com/watch?v=xPdUCxU-Pn4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/xPdUCxU-Pn4",
+        "poster": "https://i.ytimg.com/vi/xPdUCxU-Pn4/hqdefault.jpg"
       },
-      "summarySource": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of the state government where locals were gathered to receive a food handout. This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Chris",
+      "summarySource": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. The army identified the target as Abu Issa, saying he “assumed the position of Hezbollah’s Chief of Staff approximately one year ago”. The statement ",
       "related": [
-        "crowd-crush-kills-21-people-waiting-for-food-and-christmas-gifts-in-nige-b58b82",
-        "christmas-eve-spacewalk-crew-encounters-repeated-problems-during-urgent-332b07"
+        "hezbollah-says-top-commander-killed-in-israeli-strike-near-beirut-776b7d"
       ]
-    },
-    "behind-a-unesco-recognised-indonesian-food-staple-a-livelihood-increasin-67e5ad": {
-      "id": "behind-a-unesco-recognised-indonesian-food-staple-a-livelihood-increasin-67e5ad",
-      "headline": "Behind a UNESCO-recognised Indonesian food staple, a livelihood increasingly under threat",
-      "deck": "Indonesia’s producers of tempe – one of the country’s most ubiquitous foods – are struggling to keep afloat amid rising soybean prices, a weakening rupiah and urban development…",
-      "precis": "Behind a UNESCO-recognised Indonesian food staple, a livelihood increasingly under threat, according to CNA. Indonesia’s producers of tempe – one of the country’s most ubiquitous foods – are struggling to keep afloat amid rising soybean prices, a weakening rupiah and urban development pressures. Read the original at CNA.",
-      "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/asia/indonesia-tempeh-food-producers-unesco-soybean-prices-6725341",
-      "sourceHome": "https://www.channelnewsasia.com/",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T06:00:00+08:00",
-        "display": "27 December 2026, 6:00 AM HKT",
-        "short": "27 Dec, 6:00 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": "https://dam.mediacorp.sg/image/upload/s--pmOT82nZ--/c_crop,h_1125,w_2000,x_0,y_156/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/21/dsc_4644.jpg?itok=DvnW28aZ",
-      "imageCredit": "CNA (feed image)",
-      "video": {
-        "youtubeId": "pQtPwzUPWE8",
-        "channel": "The Guardian",
-        "title": "Behind the lines in Britain's new AI datacentres battle | Anywhere but Westminster",
-        "watchUrl": "https://www.youtube.com/watch?v=pQtPwzUPWE8",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/pQtPwzUPWE8",
-        "poster": "https://i.ytimg.com/vi/pQtPwzUPWE8/hqdefault.jpg"
-      },
-      "summarySource": "Indonesia’s producers of tempe – one of the country’s most ubiquitous foods – are struggling to keep afloat amid rising soybean prices, a weakening rupiah and urban development pressures.",
-      "related": []
-    },
-    "best-of-hkfp-2026-our-top-features-and-most-popular-stories-of-the-year-e2c250": {
-      "id": "best-of-hkfp-2026-our-top-features-and-most-popular-stories-of-the-year-e2c250",
-      "headline": "Best of HKFP 2026: Our top features and most popular stories of the year",
-      "deck": "This year, Team HKFP went beyond the daily news cycle to examine the forces reshaping Hong Kong, from AI’s toll on local workers and the city’s shifting climate goals to the…",
-      "precis": "Best of HKFP 2026: Our top features and most popular stories of the year, according to Hong Kong Free Press. This year, Team HKFP went beyond the daily news cycle to examine the forces reshaping Hong Kong, from AI’s toll on local workers and the city’s shifting climate goals to the shrinking space for independent bookstores. Our reporting also stayed with the survivors of the deadly Tai Po fire as they fought for housing and […] Read the original at Hong Kong Free Press.",
-      "source": "Hong Kong Free Press",
-      "sourceUrl": "https://hongkongfp.com/2026/12/26/best-of-hkfp-2026-our-top-features-and-most-popular-stories-of-the-year/",
-      "sourceHome": "https://hongkongfp.com/",
-      "author": "Hong Kong Free Press",
-      "published": {
-        "iso": "2026-12-26T09:00:00+08:00",
-        "display": "26 December 2026, 9:00 AM HKT",
-        "short": "26 Dec, 9:00 AM HKT",
-        "folio": "Saturday, 26 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": "https://hongkongfp.com/wp-content/uploads/2026/12/best-of-hkfp-1024x576.jpg",
-      "imageCredit": "Hong Kong Free Press (feed image)",
-      "video": null,
-      "summarySource": "This year, Team HKFP went beyond the daily news cycle to examine the forces reshaping Hong Kong, from AI’s toll on local workers and the city’s shifting climate goals to the shrinking space for independent bookstores. Our reporting also stayed with the survivors of the deadly Tai Po fire as they fought for housing and […]",
-      "related": [
-        "the-best-songs-of-2026-you-might-not-have-heard-ddc3f3"
-      ]
-    },
-    "malaysia-steps-up-maritime-security-off-sabah-amid-renewed-philippine-te-de1d91": {
-      "id": "malaysia-steps-up-maritime-security-off-sabah-amid-renewed-philippine-te-de1d91",
-      "headline": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
-      "deck": "The Philippines had reiterated its claim over parts of Sabah after seven Filipinos were sentenced to jail in Lahad Datu for firearms and immigration offences.",
-      "precis": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim, according to CNA. The Philippines had reiterated its claim over parts of Sabah after seven Filipinos were sentenced to jail in Lahad Datu for firearms and immigration offences. Read the original at CNA.",
-      "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/asia/malaysia-sabah-security-philippines-territorial-claim-6737421",
-      "sourceHome": "https://www.channelnewsasia.com/",
-      "author": "",
-      "published": {
-        "iso": "2026-12-26T15:27:57+08:00",
-        "display": "26 December 2026, 3:27 PM HKT",
-        "short": "26 Dec, 3:27 PM HKT",
-        "folio": "Saturday, 26 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": "https://dam.mediacorp.sg/image/upload/s--bz3V65ai--/c_crop,h_883,w_1569,x_13,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2024/09/10/FDZ_9362.jpg?itok=xb2XBv0F",
-      "imageCredit": "CNA (feed image)",
-      "video": null,
-      "summarySource": "The Philippines had reiterated its claim over parts of Sabah after seven Filipinos were sentenced to jail in Lahad Datu for firearms and immigration offences.",
-      "related": []
-    },
-    "malaysia-in-2026-how-anwar-s-allies-turned-rivals-and-put-his-government-fabc84": {
-      "id": "malaysia-in-2026-how-anwar-s-allies-turned-rivals-and-put-his-government-fabc84",
-      "headline": "Malaysia in 2026: how Anwar’s allies turned rivals and put his government to the test",
-      "deck": "At the start of 2026, Malaysian Prime Minister Anwar Ibrahim was facing questions over his commitment to reform.",
-      "precis": "Malaysia in 2026: how Anwar’s allies turned rivals and put his government to the test, according to South China Morning Post. At the start of 2026, Malaysian Prime Minister Anwar Ibrahim was facing questions over his commitment to reform. He ends the year facing a more pressing challenge – keeping his government together. Read the original at South China Morning Post.",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test",
-      "sourceHome": "https://www.scmp.com/",
-      "author": "Ushar Daniele",
-      "published": {
-        "iso": "2026-12-26T11:00:10+08:00",
-        "display": "26 December 2026, 11:00 AM HKT",
-        "short": "26 Dec, 11:00 AM HKT",
-        "folio": "Saturday, 26 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": null,
-      "imageCredit": "",
-      "video": null,
-      "summarySource": "At the start of 2026, Malaysian Prime Minister Anwar Ibrahim was facing questions over his commitment to reform. He ends the year facing a more pressing challenge – keeping his government together. The decision by the Barisan Nasional (BN) coalition to pull its support for Anwar in December capped a year in which his once-unlikely allies became increasingly fierce electoral rivals, while a series ",
-      "related": []
-    },
-    "global-competition-for-share-of-china-s-glp-1-market-set-to-heat-up-in-2-4b3dec": {
-      "id": "global-competition-for-share-of-china-s-glp-1-market-set-to-heat-up-in-2-4b3dec",
-      "headline": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
-      "deck": "Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli…",
-      "precis": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says. Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The rivalry over GLP-1 was set to grow even fiercer next year, said Jialin Zhang, head of China healthcare research at Nomura. Read the original at South China Morning Post.",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
-      "sourceHome": "https://www.scmp.com/",
-      "author": "Xinmei Shen",
-      "published": {
-        "iso": "2026-12-26T13:00:09+08:00",
-        "display": "26 December 2026, 1:00 PM HKT",
-        "short": "26 Dec, 1:00 PM HKT",
-        "folio": "Saturday, 26 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": null,
-      "imageCredit": "",
-      "video": null,
-      "summarySource": "Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The rivalry over GLP-1 was set to grow even fiercer next year, said Jialin Zhang, head of China healthcare research at Nomura. GLP-1 receptor agonists are part of an incre",
-      "related": [
-        "can-ai-topple-live-action-china-leads-the-trend-as-microdramas-captivate-287c93"
-      ]
-    },
-    "heavy-snowfall-avalanche-kill-seven-in-indian-kashmir-cd364d": {
-      "id": "heavy-snowfall-avalanche-kill-seven-in-indian-kashmir-cd364d",
-      "headline": "Heavy snowfall, avalanche kill seven in Indian Kashmir",
-      "deck": "Three people, including a four-year-old child, were killed in an avalanche in northern Kashmir's Tulail region, while four others died when a boulder struck their car near the…",
-      "precis": "Heavy snowfall, avalanche kill seven in Indian Kashmir, according to CNA. Three people, including a four-year-old child, were killed in an avalanche in northern Kashmir's Tulail region, while four others died when a boulder struck their car near the town of Banihal. Read the original at CNA.",
-      "source": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com/asia/kashmir-snowfall-avalanche-kill-seven-6737471",
-      "sourceHome": "https://www.channelnewsasia.com/",
-      "author": "",
-      "published": {
-        "iso": "2026-12-26T16:35:00+08:00",
-        "display": "26 December 2026, 4:35 PM HKT",
-        "short": "26 Dec, 4:35 PM HKT",
-        "folio": "Saturday, 26 December 2026"
-      },
-      "desk": "hong-kong",
-      "image": "https://dam.mediacorp.sg/image/upload/s--dmYvDmLt--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/2026-12-25t091349z_895506598_rc2xepaj956j_rtrmadp_3_india-weather.JPG?itok=5X_mWxFe",
-      "imageCredit": "CNA (feed image)",
-      "video": null,
-      "summarySource": "Three people, including a four-year-old child, were killed in an avalanche in northern Kashmir's Tulail region, while four others died when a boulder struck their car near the town of Banihal.",
-      "related": []
     },
     "drugs-are-a-drain-on-britain-s-economy-politicians-must-tackle-the-issue-6ec1bb": {
       "id": "drugs-are-a-drain-on-britain-s-economy-politicians-must-tackle-the-issue-6ec1bb",
@@ -841,12 +838,12 @@
       "image": "https://i.guim.co.uk/img/media/37762a4e6b67e65a0d8eff56c0d09ed888efbd87/0_2009_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=9180bb038aebad272ec153c74405e803",
       "imageCredit": "The Guardian (feed image)",
       "video": {
-        "youtubeId": "0TaEu2Oxlx0",
-        "channel": "BBC News",
-        "title": "Russia hits Ukraine with ballistic missiles shortly after Christmas ceasefire ends | BBC News",
-        "watchUrl": "https://www.youtube.com/watch?v=0TaEu2Oxlx0",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/0TaEu2Oxlx0",
-        "poster": "https://i.ytimg.com/vi/0TaEu2Oxlx0/hqdefault.jpg"
+        "youtubeId": "65Er5Sv9m7w",
+        "channel": "Associated Press",
+        "title": "Hezbollah supporters block Beirut airport road a day after Christmas pause",
+        "watchUrl": "https://www.youtube.com/watch?v=65Er5Sv9m7w",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/65Er5Sv9m7w",
+        "poster": "https://i.ytimg.com/vi/65Er5Sv9m7w/hqdefault.jpg"
       },
       "summarySource": "Drinks incorporating ‘complex flavours’ take off as people opt for alcohol-free alternatives to sweet soft drinks Pickles on a burger: classic. In a deli sandwich: essential. But as a soft drink flavour? Surely not. Yet pickle-flavoured drinks are in demand this Christmas as adults opt for “grown-up” soft drinks to pace themselves during the festivities.",
       "related": []
@@ -870,12 +867,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
       "imageCredit": "BBC News (feed image)",
       "video": {
-        "youtubeId": "DhPvRqxozkM",
-        "channel": "BBC News",
-        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
-        "watchUrl": "https://www.youtube.com/watch?v=DhPvRqxozkM",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/DhPvRqxozkM",
-        "poster": "https://i.ytimg.com/vi/DhPvRqxozkM/hqdefault.jpg"
+        "youtubeId": "0JSZ_tKt_6Q",
+        "channel": "Associated Press",
+        "title": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
+        "watchUrl": "https://www.youtube.com/watch?v=0JSZ_tKt_6Q",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/0JSZ_tKt_6Q",
+        "poster": "https://i.ytimg.com/vi/0JSZ_tKt_6Q/hqdefault.jpg"
       },
       "summarySource": "From keeping labels intact to avoiding online scammers, experts share their tips.",
       "related": []
@@ -946,6 +943,50 @@
       "summarySource": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
       "related": []
     },
+    "us-and-china-agree-to-extend-trade-truce-by-six-months-2adf69": {
+      "id": "us-and-china-agree-to-extend-trade-truce-by-six-months-2adf69",
+      "headline": "US and China agree to extend trade truce by six months",
+      "deck": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "precis": "US and China agree to extend trade truce by six months, according to BBC News. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing. Read the original at BBC News.",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "sourceHome": "https://www.bbc.com/news",
+      "author": "",
+      "published": {
+        "iso": "2026-12-24T22:25:11+08:00",
+        "display": "24 December 2026, 10:25 PM HKT",
+        "short": "24 Dec, 10:25 PM HKT",
+        "folio": "Thursday, 24 December 2026"
+      },
+      "desk": "business",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+      "imageCredit": "BBC News (feed image)",
+      "video": null,
+      "summarySource": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "related": []
+    },
+    "china-and-eu-criticise-us-move-to-restrict-ai-chip-exports-94ac4f": {
+      "id": "china-and-eu-criticise-us-move-to-restrict-ai-chip-exports-94ac4f",
+      "headline": "China and EU criticise US move to restrict AI chip exports",
+      "deck": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "precis": "China and EU criticise US move to restrict AI chip exports, according to BBC News. Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws. Read the original at BBC News.",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "sourceHome": "https://www.bbc.com/news",
+      "author": "",
+      "published": {
+        "iso": "2026-12-22T22:38:28+08:00",
+        "display": "22 December 2026, 10:38 PM HKT",
+        "short": "22 Dec, 10:38 PM HKT",
+        "folio": "Tuesday, 22 December 2026"
+      },
+      "desk": "business",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "imageCredit": "BBC News (feed image)",
+      "video": null,
+      "summarySource": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "related": []
+    },
     "no-turkey-and-a-dip-in-the-hot-tub-living-off-grid-over-the-festive-seas-e348ca": {
       "id": "no-turkey-and-a-dip-in-the-hot-tub-living-off-grid-over-the-festive-seas-e348ca",
       "headline": "No turkey and a dip in the hot tub - living off-grid over the festive season",
@@ -968,77 +1009,73 @@
       "summarySource": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
       "related": []
     },
-    "christmas-shows-our-fears-can-be-met-with-hope-beyond-measure-119140": {
-      "id": "christmas-shows-our-fears-can-be-met-with-hope-beyond-measure-119140",
-      "headline": "Christmas shows 'our fears can be met with hope beyond measure'",
-      "deck": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-      "precis": "Christmas shows 'our fears can be met with hope beyond measure', according to BBC News. Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas. Read the original at BBC News.",
+    "why-new-us-chip-controls-will-be-all-but-impossible-to-enforce-410a1e": {
+      "id": "why-new-us-chip-controls-will-be-all-but-impossible-to-enforce-410a1e",
+      "headline": "Why new US chip controls will be all but impossible to enforce",
+      "deck": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "precis": "Why new US chip controls will be all but impossible to enforce. Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China. Read the original at BBC News.",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
       "sourceHome": "https://www.bbc.com/news",
       "author": "",
       "published": {
-        "iso": "2026-12-25T15:52:16+08:00",
-        "display": "25 December 2026, 3:52 PM HKT",
-        "short": "25 Dec, 3:52 PM HKT",
-        "folio": "Friday, 25 December 2026"
+        "iso": "2026-12-23T17:57:01+08:00",
+        "display": "23 December 2026, 5:57 PM HKT",
+        "short": "23 Dec, 5:57 PM HKT",
+        "folio": "Wednesday, 23 December 2026"
       },
       "desk": "business",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eae/live/b0b07520-fd63-11f1-9a65-0bf1ce1069b4.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
       "imageCredit": "BBC News (feed image)",
-      "video": {
-        "youtubeId": "Uy2zZ-jYsEA",
-        "channel": "Reuters",
-        "title": "CCTV footage shows Christmas Day landslide in Indonesia",
-        "watchUrl": "https://www.youtube.com/watch?v=Uy2zZ-jYsEA",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/Uy2zZ-jYsEA",
-        "poster": "https://i.ytimg.com/vi/Uy2zZ-jYsEA/hqdefault.jpg"
-      },
-      "summarySource": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-      "related": []
+      "video": null,
+      "summarySource": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "related": [
+        "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7",
+        "all-the-evidence-says-it-s-bad-for-me-so-why-can-t-i-get-off-social-medi-1ff0e9"
+      ]
     },
-    "hmrc-was-owed-27bn-in-overdue-tax-this-autumn-amid-economic-squeeze-d42a1d": {
-      "id": "hmrc-was-owed-27bn-in-overdue-tax-this-autumn-amid-economic-squeeze-d42a1d",
-      "headline": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-      "deck": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn…",
-      "precis": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze. Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees’ salaries. Read the original at The Guardian.",
+    "australia-v-new-zealand-third-men-s-test-day-two-live-34e8c8": {
+      "id": "australia-v-new-zealand-third-men-s-test-day-two-live-34e8c8",
+      "headline": "Australia v New Zealand: third men’s Test, day two – live",
+      "deck": "Updates from the Boxing Day Test at the MCG Get our cricket newsletter The Spin | Get in touch with an email Deja vu!",
+      "precis": "Australia v New Zealand: third men’s Test, day two – live, according to The Guardian. Updates from the Boxing Day Test at the MCG Get our cricket newsletter The Spin | Get in touch with an email Deja vu! All of it, every part. Read the original at The Guardian.",
       "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "sourceUrl": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
       "sourceHome": "https://www.theguardian.com/",
-      "author": "Joanna Partridge",
+      "author": "Rob Smyth (now) and Geoff Lemon (earlier)",
       "published": {
-        "iso": "2026-12-25T16:00:47+08:00",
-        "display": "25 December 2026, 4:00 PM HKT",
-        "short": "25 Dec, 4:00 PM HKT",
-        "folio": "Friday, 25 December 2026"
+        "iso": "2026-12-27T14:00:18+08:00",
+        "display": "27 December 2026, 2:00 PM HKT",
+        "short": "27 Dec, 2:00 PM HKT",
+        "folio": "Sunday, 27 December 2026"
       },
-      "desk": "business",
-      "image": "https://i.guim.co.uk/img/media/519ee920827aa928f2ba5165285edadda2d49722/933_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=9967821f3a54b5974db3a849df0510b6",
+      "desk": "sport",
+      "image": "https://i.guim.co.uk/img/media/e5f654727f6a760eb3b3ccb3253bb0ac04b952a2/459_0_4105_3284/master/4105.jpg?width=140&quality=85&auto=format&fit=max&s=91fdea829d4caeb5f6b8d5157aebb7cd",
       "imageCredit": "The Guardian (feed image)",
       "video": null,
-      "summarySource": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system use",
+      "summarySource": "Updates from the Boxing Day Test at the MCG Get our cricket newsletter The Spin | Get in touch with an email Deja vu! All of it, every part. For one, another stunning Phillips catch, though it’s probably barely in his top 20. For two, Smith getting a proper start of the sort he never used to waste, then wasting it. For three, Smith getting out caught down the leg side. He is just making it far too",
       "related": []
     },
-    "could-an-exit-tax-end-italy-s-position-as-a-haven-for-the-super-rich-32170e": {
-      "id": "could-an-exit-tax-end-italy-s-position-as-a-haven-for-the-super-rich-32170e",
-      "headline": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "deck": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and…",
-      "precis": "Could an exit tax end Italy’s position as a haven for the super-rich? Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Read the original at The Guardian.",
+    "bill-belichick-spared-five-gallon-mayonnaise-bath-as-illinois-rout-unc-i-e5da2d": {
+      "id": "bill-belichick-spared-five-gallon-mayonnaise-bath-as-illinois-rout-unc-i-e5da2d",
+      "headline": "Bill Belichick spared five-gallon mayonnaise bath as Illinois rout UNC in Mayo Bowl",
+      "deck": "Illinois reel off 35 unanswered points in 35-14 win Belichick falls to 10-15 in two seasons at North Carolina Bielema and family share traditional post-game bath Illinois coach…",
+      "precis": "Bill Belichick spared five-gallon mayonnaise bath as Illinois rout UNC in Mayo Bowl, according to The Guardian. Illinois reel off 35 unanswered points in 35-14 win Belichick falls to 10-15 in two seasons at North Carolina Bielema and family share traditional post-game bath Illinois coach Bret Bielema thought he was prepared for having a five-gallon bucket of mayonnaise dumped over his head. He was wrong. Read the original at The Guardian.",
       "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football",
       "sourceHome": "https://www.theguardian.com/",
-      "author": "Lauren Almeida",
+      "author": "Agencies",
       "published": {
-        "iso": "2026-12-25T16:00:47+08:00",
-        "display": "25 December 2026, 4:00 PM HKT",
-        "short": "25 Dec, 4:00 PM HKT",
-        "folio": "Friday, 25 December 2026"
+        "iso": "2026-12-27T13:22:11+08:00",
+        "display": "27 December 2026, 1:22 PM HKT",
+        "short": "27 Dec, 1:22 PM HKT",
+        "folio": "Sunday, 27 December 2026"
       },
-      "desk": "business",
-      "image": "https://i.guim.co.uk/img/media/f57e1e41a68ab545ea7eb5f040d2104f1694f8ed/510_0_4529_3625/master/4529.jpg?width=140&quality=85&auto=format&fit=max&s=db232430543ac73fd7b4354675c047cd",
+      "desk": "sport",
+      "image": "https://i.guim.co.uk/img/media/40bd855fd1b080d6590e749d4f388a67929c27d7/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=257277c5356150a5e16426527e43db4f",
       "imageCredit": "The Guardian (feed image)",
       "video": null,
-      "summarySource": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public ser",
+      "summarySource": "Illinois reel off 35 unanswered points in 35-14 win Belichick falls to 10-15 in two seasons at North Carolina Bielema and family share traditional post-game bath Illinois coach Bret Bielema thought he was prepared for having a five-gallon bucket of mayonnaise dumped over his head. He was wrong.",
       "related": []
     },
     "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7": {
@@ -1069,8 +1106,55 @@
       },
       "summarySource": "Hongkongers flocked to a major food festival for dried seafood and snacks on Boxing Day, but not all stall holders were expecting a boost from the footfall. Visitors to the five-day Hong Kong Food Festival at the Hong Kong Convention and Exhibition Centre in Wan Chai were greeted by the scent of abalone and chicken broth as they checked out more than 100 stalls selling various goods, including fre",
       "related": [
-        "heavy-rain-and-strong-winds-sweep-in-on-boxing-day-ced2da"
+        "why-new-us-chip-controls-will-be-all-but-impossible-to-enforce-410a1e",
+        "hong-kong-s-livi-bank-suspends-fps-transfers-on-app-after-detecting-unus-ba6320",
+        "hong-kong-must-adopt-bottom-line-thinking-to-weather-global-risks-paul-c-55219d",
+        "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f"
       ]
+    },
+    "burrow-throws-four-tds-in-bengals-rout-before-commanders-rally-past-viki-69164d": {
+      "id": "burrow-throws-four-tds-in-bengals-rout-before-commanders-rally-past-viki-69164d",
+      "headline": "Burrow throws four TDs in Bengals rout before Commanders rally past Vikings",
+      "deck": "Cincinnati capitalize on five turnovers in 41-23 win Bengals two wins away from clinching AFC North Chaisson’s late interception keeps Washington alive Joe Burrow tossed four…",
+      "precis": "Burrow throws four TDs in Bengals rout before Commanders rally past Vikings, according to The Guardian. Cincinnati capitalize on five turnovers in 41-23 win Bengals two wins away from clinching AFC North Chaisson’s late interception keeps Washington alive Joe Burrow tossed four touchdowns as the Cincinnati Bengals punished a slew of errors to defeat the Indianapolis Colts 41-23 and close in on the NFL playoffs on Saturday. Quarterback Burrow led a clinical offensive performance while running back Samaje Perine rushed for 137 yards to leave Cincinnati with a commanding 10-5 record at the top of the AFC North. Read the original at The Guardian.",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/26/nfl-bengals-colts-commanders-vikings-week-16-roundup",
+      "sourceHome": "https://www.theguardian.com/",
+      "author": "Agencies",
+      "published": {
+        "iso": "2026-12-27T08:57:54+08:00",
+        "display": "27 December 2026, 8:57 AM HKT",
+        "short": "27 Dec, 8:57 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "sport",
+      "image": "https://i.guim.co.uk/img/media/0182e472906b7777c2b7c9c0d6963ea3d5578491/508_0_5013_4014/master/5013.jpg?width=140&quality=85&auto=format&fit=max&s=d4b467ba37e4f56733627f0b1b38dd29",
+      "imageCredit": "The Guardian (feed image)",
+      "video": null,
+      "summarySource": "Cincinnati capitalize on five turnovers in 41-23 win Bengals two wins away from clinching AFC North Chaisson’s late interception keeps Washington alive Joe Burrow tossed four touchdowns as the Cincinnati Bengals punished a slew of errors to defeat the Indianapolis Colts 41-23 and close in on the NFL playoffs on Saturday. Quarterback Burrow led a clinical offensive performance while running back Sa",
+      "related": []
+    },
+    "tribeca-loyal-extends-lead-in-sydney-to-hobart-race-as-first-retirements-6fbdd0": {
+      "id": "tribeca-loyal-extends-lead-in-sydney-to-hobart-race-as-first-retirements-6fbdd0",
+      "headline": "Tribeca Loyal extends lead in Sydney to Hobart race as first retirements confirmed",
+      "deck": "Anthony Bell’s crew on track for return to glory in Boxing Day classic Frontrunners followed nearest by InfoTrack and Palm Beach XI As the crew of Tribeca Loyal extend their…",
+      "precis": "Tribeca Loyal extends lead in Sydney to Hobart race as first retirements confirmed, according to The Guardian. Anthony Bell’s crew on track for return to glory in Boxing Day classic Frontrunners followed nearest by InfoTrack and Palm Beach XI As the crew of Tribeca Loyal extend their lead and contenders pass the New South Wales border in the Sydney to Hobart race, the first retirements from the fleet have been confirmed. Anthony Bell’s crew were on track for a glorious return to the Boxing Day classic on Sunday, a decade on from their victorious 2016 race. Read the original at The Guardian.",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/26/sydney-to-hobart-yacht-race-tribeca-loyal-wild-thing-infotrack",
+      "sourceHome": "https://www.theguardian.com/",
+      "author": "Australian Associated Press",
+      "published": {
+        "iso": "2026-12-27T09:34:15+08:00",
+        "display": "27 December 2026, 9:34 AM HKT",
+        "short": "27 Dec, 9:34 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "sport",
+      "image": "https://i.guim.co.uk/img/media/4b600ac6955be403bfaf948dd05a3387138d8f93/333_0_2438_1950/master/2438.jpg?width=140&quality=85&auto=format&fit=max&s=217088faba5fb3c61d37b0a3e0c7a0d3",
+      "imageCredit": "The Guardian (feed image)",
+      "video": null,
+      "summarySource": "Anthony Bell’s crew on track for return to glory in Boxing Day classic Frontrunners followed nearest by InfoTrack and Palm Beach XI As the crew of Tribeca Loyal extend their lead and contenders pass the New South Wales border in the Sydney to Hobart race, the first retirements from the fleet have been confirmed. Anthony Bell’s crew were on track for a glorious return to the Boxing Day classic on S",
+      "related": []
     },
     "brighton-routs-struggling-fulham-to-move-into-second-place-in-premier-le-a9d980": {
       "id": "brighton-routs-struggling-fulham-to-move-into-second-place-in-premier-le-a9d980",
@@ -1092,10 +1176,97 @@
       "imageCredit": "The Japan Times (feed image)",
       "video": null,
       "summarySource": "Brighton is the league's top scorer with 36 goals and has also conceded the fewest with 11.",
+      "related": []
+    },
+    "is-the-injury-time-out-law-flawed-4bedea": {
+      "id": "is-the-injury-time-out-law-flawed-4bedea",
+      "headline": "Is the injury time out law flawed?",
+      "deck": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken…",
+      "precis": "Is the injury time out law flawed? Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men. Read the original at BBC Sport.",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
+      "sourceHome": "https://www.bbc.com/sport",
+      "author": "",
+      "published": {
+        "iso": "2026-12-27T08:10:58+08:00",
+        "display": "27 December 2026, 8:10 AM HKT",
+        "short": "27 Dec, 8:10 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "BBC Sport (feed image)",
+      "video": null,
+      "summarySource": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
+      "related": []
+    },
+    "donnarumma-needs-to-be-taken-out-of-man-city-team-rooney-7daff9": {
+      "id": "donnarumma-needs-to-be-taken-out-of-man-city-team-rooney-7daff9",
+      "headline": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "deck": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1…",
+      "precis": "Donnarumma needs to be taken out of Man City team - Rooney, according to BBC Sport. Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League. Read the original at BBC Sport.",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
+      "sourceHome": "https://www.bbc.com/sport",
+      "author": "",
+      "published": {
+        "iso": "2026-12-27T08:10:52+08:00",
+        "display": "27 December 2026, 8:10 AM HKT",
+        "short": "27 Dec, 8:10 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg",
+      "imageCredit": "BBC Sport (feed image)",
+      "video": null,
+      "summarySource": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
       "related": [
-        "premier-league-is-tighter-than-ever-but-guardiola-s-perpetual-revolution-6db657",
-        "newcastle-united-v-manchester-city-premier-league-live-520885"
+        "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle-1ea982"
       ]
+    },
+    "australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-eng-30c0f8": {
+      "id": "australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-eng-30c0f8",
+      "headline": "Australian sport power couple Mary Fowler and Nathan Cleary announce engagement",
+      "deck": "Matildas star shares news in set of wintry photos on social media, saying ‘I didn’t snow love could be this good’ Get our breaking news email , free app or daily news podcast…",
+      "precis": "Australian sport power couple Mary Fowler and Nathan Cleary announce engagement, according to The Guardian. Matildas star shares news in set of wintry photos on social media, saying ‘I didn’t snow love could be this good’ Get our breaking news email , free app or daily news podcast The Australian sporting power couple Nathan Cleary and Mary Fowler have delighted their fans by announcing their engagement. The Penrith captain popped the question to the Matildas and Manchester City star after more than three years of dating. Read the original at The Guardian.",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/27/australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-engagement",
+      "sourceHome": "https://www.theguardian.com/",
+      "author": "Australian Associated Press",
+      "published": {
+        "iso": "2026-12-27T07:20:56+08:00",
+        "display": "27 December 2026, 7:20 AM HKT",
+        "short": "27 Dec, 7:20 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "sport",
+      "image": "https://i.guim.co.uk/img/media/0f8940441f19ee90677615cd3a4b6059d05465dd/0_589_1862_1488/master/1862.jpg?width=140&quality=85&auto=format&fit=max&s=c8e726e5585a9d1281a17761db088013",
+      "imageCredit": "The Guardian (feed image)",
+      "video": null,
+      "summarySource": "Matildas star shares news in set of wintry photos on social media, saying ‘I didn’t snow love could be this good’ Get our breaking news email , free app or daily news podcast The Australian sporting power couple Nathan Cleary and Mary Fowler have delighted their fans by announcing their engagement. The Penrith captain popped the question to the Matildas and Manchester City star after more than thr",
+      "related": []
+    },
+    "you-have-to-think-to-change-something-maresca-on-donnarumma-error-02311e": {
+      "id": "you-have-to-think-to-change-something-maresca-on-donnarumma-error-02311e",
+      "headline": "'You have to think to change something' - Maresca on Donnarumma error",
+      "deck": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during…",
+      "precis": "'You have to think to change something' - Maresca on Donnarumma error. Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League. Read the original at BBC Sport.",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
+      "sourceHome": "https://www.bbc.com/sport",
+      "author": "",
+      "published": {
+        "iso": "2026-12-27T07:02:03+08:00",
+        "display": "27 December 2026, 7:02 AM HKT",
+        "short": "27 Dec, 7:02 AM HKT",
+        "folio": "Sunday, 27 December 2026"
+      },
+      "desk": "sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "BBC Sport (feed image)",
+      "video": null,
+      "summarySource": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
+      "related": []
     },
     "pochettino-wants-man-utd-players-to-ignore-transfer-rumours-1dd384": {
       "id": "pochettino-wants-man-utd-players-to-ignore-transfer-rumours-1dd384",
@@ -1117,256 +1288,53 @@
       "imageCredit": "BBC Sport (feed image)",
       "video": null,
       "summarySource": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-      "related": [
-        "man-utd-and-barcelona-eye-mateta-sunday-s-gossip-f2dc5c"
-      ]
-    },
-    "cool-haaland-hapless-donnarumma-newcastle-v-man-city-player-ratings-38d021": {
-      "id": "cool-haaland-hapless-donnarumma-newcastle-v-man-city-player-ratings-38d021",
-      "headline": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "deck": "How Newcastle and Man City players rated following their Premier League match.",
-      "precis": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings, according to BBC Sport. How Newcastle and Man City players rated following their Premier League match. Read the original at BBC Sport.",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
-      "sourceHome": "https://www.bbc.com/sport",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T06:00:02+08:00",
-        "display": "27 December 2026, 6:00 AM HKT",
-        "short": "27 Dec, 6:00 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fcd/live/699a5180-0171-11f2-b118-b398feeac5c9.jpg",
-      "imageCredit": "BBC Sport (feed image)",
-      "video": null,
-      "summarySource": "How Newcastle and Man City players rated following their Premier League match.",
-      "related": [
-        "ngumoha-shines-but-isak-poor-player-ratings-for-hull-v-liverpool-4d0a47",
-        "newcastle-united-v-manchester-city-premier-league-live-520885"
-      ]
-    },
-    "newcastle-united-v-manchester-city-premier-league-live-520885": {
-      "id": "newcastle-united-v-manchester-city-premier-league-live-520885",
-      "headline": "Newcastle United v Manchester City: Premier League – live",
-      "deck": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special…",
-      "precis": "Newcastle United v Manchester City: Premier League – live, according to The Guardian. ⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don’t want to take any risks in this period but he got the green light.” Read the original at The Guardian.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
-      "sourceHome": "https://www.theguardian.com/",
-      "author": "Tom Davies",
-      "published": {
-        "iso": "2026-12-27T05:46:23+08:00",
-        "display": "27 December 2026, 5:46 AM HKT",
-        "short": "27 Dec, 5:46 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "sport",
-      "image": "https://i.guim.co.uk/img/media/748434b8cf1c0c48ebe4e04a8681ddf728947c21/116_0_1508_1206/master/1508.jpg?width=140&quality=85&auto=format&fit=max&s=f2b77cd4d208f6cd74144cb0aed5e9b5",
-      "imageCredit": "The Guardian (feed image)",
-      "video": null,
-      "summarySource": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don’t want to take any risks in this period but he got the green light.”",
-      "related": [
-        "premier-league-is-tighter-than-ever-but-guardiola-s-perpetual-revolution-6db657",
-        "cool-haaland-hapless-donnarumma-newcastle-v-man-city-player-ratings-38d021",
-        "brighton-routs-struggling-fulham-to-move-into-second-place-in-premier-le-a9d980"
-      ]
-    },
-    "tribeca-loyal-surges-ahead-in-sydney-to-hobart-yacht-race-6fbdd0": {
-      "id": "tribeca-loyal-surges-ahead-in-sydney-to-hobart-yacht-race-6fbdd0",
-      "headline": "Tribeca Loyal surges ahead in Sydney to Hobart yacht race",
-      "deck": "Anthony Bell’s crew on track for a glorious return, followed by InfoTrack Wild weather passes as Boxing Day a tranquil relief for all the sailors Tribeca Loyal has established…",
-      "precis": "Tribeca Loyal surges ahead in Sydney to Hobart yacht race, according to The Guardian. Anthony Bell’s crew on track for a glorious return, followed by InfoTrack Wild weather passes as Boxing Day a tranquil relief for all the sailors Tribeca Loyal has established a commanding lead as first morning light rises on day two of the Sydney to Hobart, with all 91 starters continuing to sail south. On Sunday, Anthony Bell’s crew were on track for a glorious return to the Boxing Day classic, a decade on from their victorious 2016 race. Read the original at The Guardian.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/26/sydney-to-hobart-yacht-race-tribeca-loyal-wild-thing-infotrack",
-      "sourceHome": "https://www.theguardian.com/",
-      "author": "Australian Associated Press",
-      "published": {
-        "iso": "2026-12-27T05:46:09+08:00",
-        "display": "27 December 2026, 5:46 AM HKT",
-        "short": "27 Dec, 5:46 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "sport",
-      "image": "https://i.guim.co.uk/img/media/e671a13c8b51d0a136955331c08adfe54e68c1f3/406_0_4046_3239/master/4046.jpg?width=140&quality=85&auto=format&fit=max&s=5ecf2c68ffc54a9efe95d475cf6707fb",
-      "imageCredit": "The Guardian (feed image)",
-      "video": null,
-      "summarySource": "Anthony Bell’s crew on track for a glorious return, followed by InfoTrack Wild weather passes as Boxing Day a tranquil relief for all the sailors Tribeca Loyal has established a commanding lead as first morning light rises on day two of the Sydney to Hobart, with all 91 starters continuing to sail south. On Sunday, Anthony Bell’s crew were on track for a glorious return to the Boxing Day classic, ",
       "related": []
     },
-    "heavy-rain-and-strong-winds-sweep-in-on-boxing-day-ced2da": {
-      "id": "heavy-rain-and-strong-winds-sweep-in-on-boxing-day-ced2da",
-      "headline": "Heavy rain and strong winds sweep in on Boxing Day",
-      "deck": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
-      "precis": "Heavy rain and strong winds sweep in on Boxing Day, according to BBC News. After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains. Read the original at BBC News.",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo",
-      "sourceHome": "https://www.bbc.com/news",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T04:38:06+08:00",
-        "display": "27 December 2026, 4:38 AM HKT",
-        "short": "27 Dec, 4:38 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6dd/live/c5b912a0-013d-11f2-83aa-1be806eb3ef7.jpg",
-      "imageCredit": "BBC News (feed image)",
-      "video": {
-        "youtubeId": "7Vxu2mhcOPM",
-        "channel": "Sky News",
-        "title": "Boxing Day hunts meet as Labour MPs push for a ban on trail hunting",
-        "watchUrl": "https://www.youtube.com/watch?v=7Vxu2mhcOPM",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/7Vxu2mhcOPM",
-        "poster": "https://i.ytimg.com/vi/7Vxu2mhcOPM/hqdefault.jpg"
-      },
-      "summarySource": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
-      "related": [
-        "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7"
-      ]
-    },
-    "gloucester-roar-into-prem-top-four-after-red-mist-descends-on-sale-0e76fb": {
-      "id": "gloucester-roar-into-prem-top-four-after-red-mist-descends-on-sale-0e76fb",
-      "headline": "Gloucester roar into Prem top four after red mist descends on Sale",
-      "deck": "Sale 26-29 Gloucester Visitors hang on to ruin Ben Curry’s 200th Sale game As the final whistle sounded, Gloucester’s players leapt in the air like wild men and roared their…",
-      "precis": "Gloucester roar into Prem top four after red mist descends on Sale, according to The Guardian. Sale 26-29 Gloucester Visitors hang on to ruin Ben Curry’s 200th Sale game As the final whistle sounded, Gloucester’s players leapt in the air like wild men and roared their delight before being serenaded by several hundred supporters waving red and white scarves. It was a deserved moment of glory after a first league win for the Cherry and Whites on this ground since October 2019. Read the original at The Guardian.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
-      "sourceHome": "https://www.theguardian.com/",
-      "author": "Ross Heppenstall at CorpAcq Stadium",
-      "published": {
-        "iso": "2026-12-27T04:30:36+08:00",
-        "display": "27 December 2026, 4:30 AM HKT",
-        "short": "27 Dec, 4:30 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "sport",
-      "image": "https://i.guim.co.uk/img/media/63029b081b83fee1ea17a0c3091d66f2ec34360f/2_31_2085_1668/master/2085.jpg?width=140&quality=85&auto=format&fit=max&s=f2832c3e9dc23ae896cf3e5f8642a530",
-      "imageCredit": "The Guardian (feed image)",
-      "video": null,
-      "summarySource": "Sale 26-29 Gloucester Visitors hang on to ruin Ben Curry’s 200th Sale game As the final whistle sounded, Gloucester’s players leapt in the air like wild men and roared their delight before being serenaded by several hundred supporters waving red and white scarves. It was a deserved moment of glory after a first league win for the Cherry and Whites on this ground since October 2019. They climbed ba",
-      "related": [
-        "gloucester-go-third-after-edging-to-win-at-sale-3c5cdc"
-      ]
-    },
-    "the-referee-panicked-iraola-critical-over-hull-equaliser-466657": {
-      "id": "the-referee-panicked-iraola-critical-over-hull-equaliser-466657",
-      "headline": "The referee 'panicked' - Iraola critical over Hull equaliser",
-      "deck": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the…",
-      "precis": "The referee 'panicked' - Iraola critical over Hull equaliser, according to BBC Sport. Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men. Read the original at BBC Sport.",
+    "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle-1ea982": {
+      "id": "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle-1ea982",
+      "headline": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "deck": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier…",
+      "precis": "Doku spares Donnarumma's blushes as Man City beat Newcastle, according to BBC Sport. Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October. Read the original at BBC Sport.",
       "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
       "sourceHome": "https://www.bbc.com/sport",
       "author": "",
       "published": {
-        "iso": "2026-12-27T04:22:07+08:00",
-        "display": "27 December 2026, 4:22 AM HKT",
-        "short": "27 Dec, 4:22 AM HKT",
+        "iso": "2026-12-27T06:37:47+08:00",
+        "display": "27 December 2026, 6:37 AM HKT",
+        "short": "27 Dec, 6:37 AM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg",
       "imageCredit": "BBC Sport (feed image)",
       "video": null,
-      "summarySource": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+      "summarySource": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
       "related": [
-        "referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal-2896ac"
+        "donnarumma-needs-to-be-taken-out-of-man-city-team-rooney-7daff9"
       ]
     },
-    "man-utd-and-barcelona-eye-mateta-sunday-s-gossip-f2dc5c": {
-      "id": "man-utd-and-barcelona-eye-mateta-sunday-s-gossip-f2dc5c",
-      "headline": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-      "deck": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers…",
-      "precis": "Man Utd and Barcelona eye Mateta - Sunday's gossip, according to BBC Sport. Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more. Read the original at BBC Sport.",
+    "contentious-hull-equaliser-earns-draw-with-liverpool-fad183": {
+      "id": "contentious-hull-equaliser-earns-draw-with-liverpool-fad183",
+      "headline": "Contentious Hull equaliser earns draw with Liverpool",
+      "deck": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped…",
+      "precis": "Contentious Hull equaliser earns draw with Liverpool, according to BBC Sport. Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez. Read the original at BBC Sport.",
       "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
       "sourceHome": "https://www.bbc.com/sport",
       "author": "",
       "published": {
-        "iso": "2026-12-27T04:21:21+08:00",
-        "display": "27 December 2026, 4:21 AM HKT",
-        "short": "27 Dec, 4:21 AM HKT",
+        "iso": "2026-12-27T06:37:30+08:00",
+        "display": "27 December 2026, 6:37 AM HKT",
+        "short": "27 Dec, 6:37 AM HKT",
         "folio": "Sunday, 27 December 2026"
       },
       "desk": "sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
       "imageCredit": "BBC Sport (feed image)",
       "video": null,
-      "summarySource": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-      "related": [
-        "pochettino-wants-man-utd-players-to-ignore-transfer-rumours-1dd384"
-      ]
-    },
-    "gomez-unsure-why-he-was-asked-to-leave-pitch-81c328": {
-      "id": "gomez-unsure-why-he-was-asked-to-leave-pitch-81c328",
-      "headline": "Gomez unsure why he was asked to leave pitch",
-      "deck": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored…",
-      "precis": "Gomez unsure why he was asked to leave pitch. Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal. Read the original at BBC Sport.",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo",
-      "sourceHome": "https://www.bbc.com/sport",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T04:19:36+08:00",
-        "display": "27 December 2026, 4:19 AM HKT",
-        "short": "27 Dec, 4:19 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg",
-      "imageCredit": "BBC Sport (feed image)",
-      "video": null,
-      "summarySource": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+      "summarySource": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
       "related": []
-    },
-    "premier-league-is-tighter-than-ever-but-guardiola-s-perpetual-revolution-6db657": {
-      "id": "premier-league-is-tighter-than-ever-but-guardiola-s-perpetual-revolution-6db657",
-      "headline": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-      "deck": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no…",
-      "precis": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed. A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no team in the Premier League is playing especially well. Only Hull had won their previous two games going into last weekend; going into the first weekend of December, only Newcastle had. Read the original at The Guardian.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-      "sourceHome": "https://www.theguardian.com/",
-      "author": "Jonathan Wilson",
-      "published": {
-        "iso": "2026-12-27T04:00:30+08:00",
-        "display": "27 December 2026, 4:00 AM HKT",
-        "short": "27 Dec, 4:00 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "sport",
-      "image": "https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=140&quality=85&auto=format&fit=max&s=177ff0fb831e5b13c5b25bd2200be4e1",
-      "imageCredit": "The Guardian (feed image)",
-      "video": null,
-      "summarySource": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no team in the Premier League is playing especially well. Only Hull had won their previous two games going into last weekend; going into the first weekend of December, only Newcastle had. If nobody can put any sort of run togeth",
-      "related": [
-        "newcastle-united-v-manchester-city-premier-league-live-520885",
-        "brighton-routs-struggling-fulham-to-move-into-second-place-in-premier-le-a9d980"
-      ]
-    },
-    "gloucester-go-third-after-edging-to-win-at-sale-3c5cdc": {
-      "id": "gloucester-go-third-after-edging-to-win-at-sale-3c5cdc",
-      "headline": "Gloucester go third after edging to win at Sale",
-      "deck": "Gloucester edge to victory against Sale to beat the Sharks at home in the league for the first time since October 2019.",
-      "precis": "Gloucester go third after edging to win at Sale, according to BBC Sport. Gloucester edge to victory against Sale to beat the Sharks at home in the league for the first time since October 2019. Read the original at BBC Sport.",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cw20x3xljnx8o",
-      "sourceHome": "https://www.bbc.com/sport",
-      "author": "",
-      "published": {
-        "iso": "2026-12-27T03:57:59+08:00",
-        "display": "27 December 2026, 3:57 AM HKT",
-        "short": "27 Dec, 3:57 AM HKT",
-        "folio": "Sunday, 27 December 2026"
-      },
-      "desk": "sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f6c/live/eceb3970-0165-11f2-a655-b7e2774b9899.jpg",
-      "imageCredit": "BBC Sport (feed image)",
-      "video": null,
-      "summarySource": "Gloucester edge to victory against Sale to beat the Sharks at home in the league for the first time since October 2019.",
-      "related": [
-        "gloucester-roar-into-prem-top-four-after-red-mist-descends-on-sale-0e76fb"
-      ]
     },
     "harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-as-christmas-day-viewi-f074dc": {
       "id": "harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-as-christmas-day-viewi-f074dc",
@@ -1387,12 +1355,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg",
       "imageCredit": "BBC News (feed image)",
       "video": {
-        "youtubeId": "EDmw6qg9Xoo",
-        "channel": "BBC News",
-        "title": "On set with the cast of the new Harry Potter TV series | BBC News",
-        "watchUrl": "https://www.youtube.com/watch?v=EDmw6qg9Xoo",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/EDmw6qg9Xoo",
-        "poster": "https://i.ytimg.com/vi/EDmw6qg9Xoo/hqdefault.jpg"
+        "youtubeId": "Qxm9dlK0L6A",
+        "channel": "Sky News",
+        "title": "UK sees warmest Christmas Day since 1920 as temperatures reach 15.5C",
+        "watchUrl": "https://www.youtube.com/watch?v=Qxm9dlK0L6A",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Qxm9dlK0L6A",
+        "poster": "https://i.ytimg.com/vi/Qxm9dlK0L6A/hqdefault.jpg"
       },
       "summarySource": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
       "related": [
@@ -1499,9 +1467,7 @@
       "imageCredit": "The Guardian (feed image)",
       "video": null,
       "summarySource": "From a sax-drenched ballad to experimental psych, Guardian writers pick their favourite underheard songs of the year Dedicated to Lavanderos, Honduras, and conceived as a journey on a little red bus, Copenhagen-based Xenia Xamanek’s Busito Rojo finds its sense of place in movement, routine and familiarity. Dogs bark and voices chatter throughout, while a softly padded melody curls around them, len",
-      "related": [
-        "best-of-hkfp-2026-our-top-features-and-most-popular-stories-of-the-year-e2c250"
-      ]
+      "related": []
     },
     "the-ultimate-slobbing-out-guide-40-old-and-new-films-and-tv-shows-to-bin-007afb": {
       "id": "the-ultimate-slobbing-out-guide-40-old-and-new-films-and-tv-shows-to-bin-007afb",
@@ -1521,14 +1487,7 @@
       "desk": "culture",
       "image": "https://i.guim.co.uk/img/media/0abd8b838b324e7fc132be4138fcf390ad22b957/0_532_3213_2569/master/3213.jpg?width=140&quality=85&auto=format&fit=max&s=631678ebe35cf76dbccb8e23e512fa23",
       "imageCredit": "The Guardian (feed image)",
-      "video": {
-        "youtubeId": "EDmw6qg9Xoo",
-        "channel": "BBC News",
-        "title": "On set with the cast of the new Harry Potter TV series | BBC News",
-        "watchUrl": "https://www.youtube.com/watch?v=EDmw6qg9Xoo",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/EDmw6qg9Xoo",
-        "poster": "https://i.ytimg.com/vi/EDmw6qg9Xoo/hqdefault.jpg"
-      },
+      "video": null,
       "summarySource": "From cult hits such as Backrooms to must-watch telly including Waiting for the Out – plus classics of the big and small screen – here are our home entertainment suggestions for the gap between Xmas and the return to reality",
       "related": []
     },
@@ -1575,12 +1534,12 @@
       "image": "https://i.guim.co.uk/img/media/6ed72ce57050296cc9989b79a90a977100103d47/615_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=9ec6cef10ce2004e212ab5c551b1f4d6",
       "imageCredit": "The Guardian (feed image)",
       "video": {
-        "youtubeId": "dbmhHzPaHSI",
-        "channel": "BBC News",
-        "title": "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews",
-        "watchUrl": "https://www.youtube.com/watch?v=dbmhHzPaHSI",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/dbmhHzPaHSI",
-        "poster": "https://i.ytimg.com/vi/dbmhHzPaHSI/hqdefault.jpg"
+        "youtubeId": "KSmyxUMGP9A",
+        "channel": "Associated Press",
+        "title": "King Charles III and members of the royal family attend a Christmas service",
+        "watchUrl": "https://www.youtube.com/watch?v=KSmyxUMGP9A",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/KSmyxUMGP9A",
+        "poster": "https://i.ytimg.com/vi/KSmyxUMGP9A/hqdefault.jpg"
       },
       "summarySource": "This documentary about the King’s (formerly Prince’s) trust is a total tear-jerker – and the interactions between Elba and the royal are hugely telegenic I hope you’ve finished drying your eyes and blowing your nose after the unexpected tear-jerker that was Cracking Job, Gromit! Aardman at 50 because here comes another opportunity to let out all those emotions you’ve been penning up over the seaso",
       "related": []
@@ -1626,12 +1585,12 @@
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6064016-e1",
       "imageCredit": "NPR (feed image)",
       "video": {
-        "youtubeId": "aJDWBb1TQeU",
-        "channel": "Reuters",
-        "title": "Diving Santa graces Kuala Lumpur aquarium for Christmas",
-        "watchUrl": "https://www.youtube.com/watch?v=aJDWBb1TQeU",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/aJDWBb1TQeU",
-        "poster": "https://i.ytimg.com/vi/aJDWBb1TQeU/hqdefault.jpg"
+        "youtubeId": "je5Y6TWrE4s",
+        "channel": "Associated Press",
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+        "watchUrl": "https://www.youtube.com/watch?v=je5Y6TWrE4s",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/je5Y6TWrE4s",
+        "poster": "https://i.ytimg.com/vi/je5Y6TWrE4s/hqdefault.jpg"
       },
       "summarySource": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic.",
       "related": []
@@ -1655,12 +1614,12 @@
       "image": "https://i.guim.co.uk/img/media/7fca1932c2a199a821979b7c6286e4a84547dc70/0_0_3571_2857/master/3571.jpg?width=140&quality=85&auto=format&fit=max&s=3d0b712faf7ab853ba89353f2775b804",
       "imageCredit": "The Guardian (feed image)",
       "video": {
-        "youtubeId": "rDdtOd5ugkc",
-        "channel": "BBC News",
-        "title": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
-        "watchUrl": "https://www.youtube.com/watch?v=rDdtOd5ugkc",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/rDdtOd5ugkc",
-        "poster": "https://i.ytimg.com/vi/rDdtOd5ugkc/hqdefault.jpg"
+        "youtubeId": "_4GHON2hbiI",
+        "channel": "Associated Press",
+        "title": "How people in Bethlehem, Gaza, Ukraine and across the world celebrated Christmas",
+        "watchUrl": "https://www.youtube.com/watch?v=_4GHON2hbiI",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/_4GHON2hbiI",
+        "poster": "https://i.ytimg.com/vi/_4GHON2hbiI/hqdefault.jpg"
       },
       "summarySource": "Amanda sets out to host the most bougie-cool Christmas soiree ever – and, of course, it’s carnage! She’s the comedy gift that may never stop giving It’s Christmas Eve in a quite nice part of north-west London, and Amanda (Lucy Punch) has driven her somewhat challenging mother Felicity (Joanna Lumley) to the airport to spend Christmas abroad, leaving Amanda to focus on simple traditions. A tree, so",
       "related": []
@@ -1683,14 +1642,7 @@
       "desk": "culture",
       "image": "https://i.guim.co.uk/img/media/974fdb397885ef16606fb87c7d1d8f6b360f6348/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=1d8c8052d6200244674e16403a8670df",
       "imageCredit": "The Guardian (feed image)",
-      "video": {
-        "youtubeId": "EDmw6qg9Xoo",
-        "channel": "BBC News",
-        "title": "On set with the cast of the new Harry Potter TV series | BBC News",
-        "watchUrl": "https://www.youtube.com/watch?v=EDmw6qg9Xoo",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/EDmw6qg9Xoo",
-        "poster": "https://i.ytimg.com/vi/EDmw6qg9Xoo/hqdefault.jpg"
-      },
+      "video": null,
       "summarySource": "This grittier wartime prequel is set against blitz rubble and sirens. But there is still so much love and compassion at every turn – it will even tug on the most robust heartstrings In many households, it simply wouldn’t be Christmas without Call the Midwife. Since 2012, it has been a festive constant – not even pausing during the pandemic. Except this year, things look a little different at Nonna",
       "related": []
     },
@@ -1713,12 +1665,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
       "imageCredit": "BBC News (feed image)",
       "video": {
-        "youtubeId": "qESNOlsjzoc",
-        "channel": "BBC News",
-        "title": "Royals attend Christmas Day church service at Sandringham. #RoyalFamily #Christmas #BBCNews",
-        "watchUrl": "https://www.youtube.com/watch?v=qESNOlsjzoc",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/qESNOlsjzoc",
-        "poster": "https://i.ytimg.com/vi/qESNOlsjzoc/hqdefault.jpg"
+        "youtubeId": "kaEWuPvEQw8",
+        "channel": "Associated Press",
+        "title": "Pope Leo XIV highlights wars and the challenges of AI in Christmas Mass",
+        "watchUrl": "https://www.youtube.com/watch?v=kaEWuPvEQw8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/kaEWuPvEQw8",
+        "poster": "https://i.ytimg.com/vi/kaEWuPvEQw8/hqdefault.jpg"
       },
       "summarySource": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
       "related": []
@@ -1767,6 +1719,28 @@
       "summarySource": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
       "related": []
     },
+    "gravity-isn-t-enough-the-spotted-lanternfly-s-waste-disposal-system-need-60bc9f": {
+      "id": "gravity-isn-t-enough-the-spotted-lanternfly-s-waste-disposal-system-need-60bc9f",
+      "headline": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "deck": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+      "precis": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult, according to NPR. New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste. Read the original at NPR.",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+      "sourceHome": "https://www.npr.org/",
+      "author": "Jonathan Lambert",
+      "published": {
+        "iso": "2026-12-26T01:33:44+08:00",
+        "display": "26 December 2026, 1:33 AM HKT",
+        "short": "26 Dec, 1:33 AM HKT",
+        "folio": "Saturday, 26 December 2026"
+      },
+      "desk": "science",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1414+0+0/resize/2121x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2F51%2F2f54115e43aab8f43fe2407bedfa%2Fgettyimages-1334543280.jpg",
+      "imageCredit": "NPR (feed image)",
+      "video": null,
+      "summarySource": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+      "related": []
+    },
     "i-m-spending-christmas-day-on-christmas-island-with-100-million-crabs-9f8b21": {
       "id": "i-m-spending-christmas-day-on-christmas-island-with-100-million-crabs-9f8b21",
       "headline": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
@@ -1786,12 +1760,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
       "imageCredit": "BBC News (feed image)",
       "video": {
-        "youtubeId": "D1-oMsR6Daw",
-        "channel": "Al Jazeera English",
-        "title": "Peruvians fight on Christmas Day to settle disputes",
-        "watchUrl": "https://www.youtube.com/watch?v=D1-oMsR6Daw",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/D1-oMsR6Daw",
-        "poster": "https://i.ytimg.com/vi/D1-oMsR6Daw/hqdefault.jpg"
+        "youtubeId": "Qxm9dlK0L6A",
+        "channel": "Sky News",
+        "title": "UK sees warmest Christmas Day since 1920 as temperatures reach 15.5C",
+        "watchUrl": "https://www.youtube.com/watch?v=Qxm9dlK0L6A",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Qxm9dlK0L6A",
+        "poster": "https://i.ytimg.com/vi/Qxm9dlK0L6A/hqdefault.jpg"
       },
       "summarySource": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
       "related": [
@@ -1839,17 +1813,39 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
       "imageCredit": "BBC News (feed image)",
       "video": {
-        "youtubeId": "Ylmi1F_0doQ",
-        "channel": "BBC News",
-        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station. #BBCNews",
-        "watchUrl": "https://www.youtube.com/watch?v=Ylmi1F_0doQ",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/Ylmi1F_0doQ",
-        "poster": "https://i.ytimg.com/vi/Ylmi1F_0doQ/hqdefault.jpg"
+        "youtubeId": "b2t5TTOtFE4",
+        "channel": "Associated Press",
+        "title": "Zelenskyy visits children as Ukrainians attend Mass during a Christmas ceasefire",
+        "watchUrl": "https://www.youtube.com/watch?v=b2t5TTOtFE4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/b2t5TTOtFE4",
+        "poster": "https://i.ytimg.com/vi/b2t5TTOtFE4/hqdefault.jpg"
       },
       "summarySource": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "related": [
         "christmas-eve-spacewalk-crew-encounters-repeated-problems-during-urgent-332b07"
       ]
+    },
+    "dr-congo-floods-kill-at-least-115-in-kinshasa-0fca78": {
+      "id": "dr-congo-floods-kill-at-least-115-in-kinshasa-0fca78",
+      "headline": "DR Congo floods kill at least 115 in Kinshasa",
+      "deck": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "precis": "DR Congo floods kill at least 115 in Kinshasa, according to BBC News. Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say. Read the original at BBC News.",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+      "sourceHome": "https://www.bbc.com/news",
+      "author": "",
+      "published": {
+        "iso": "2026-12-25T07:14:26+08:00",
+        "display": "25 December 2026, 7:14 AM HKT",
+        "short": "25 Dec, 7:14 AM HKT",
+        "folio": "Friday, 25 December 2026"
+      },
+      "desk": "science",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+      "imageCredit": "BBC News (feed image)",
+      "video": null,
+      "summarySource": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "related": []
     },
     "christmas-eve-spacewalk-crew-encounters-repeated-problems-during-urgent-332b07": {
       "id": "christmas-eve-spacewalk-crew-encounters-repeated-problems-during-urgent-332b07",
@@ -1870,40 +1866,17 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg",
       "imageCredit": "BBC News (feed image)",
       "video": {
-        "youtubeId": "Ylmi1F_0doQ",
-        "channel": "BBC News",
-        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station. #BBCNews",
-        "watchUrl": "https://www.youtube.com/watch?v=Ylmi1F_0doQ",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/Ylmi1F_0doQ",
-        "poster": "https://i.ytimg.com/vi/Ylmi1F_0doQ/hqdefault.jpg"
+        "youtubeId": "L7iXToGIWTE",
+        "channel": "Sky News",
+        "title": "Russia launches ballistic missile attack on Kyiv after Christmas ceasefire",
+        "watchUrl": "https://www.youtube.com/watch?v=L7iXToGIWTE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/L7iXToGIWTE",
+        "poster": "https://i.ytimg.com/vi/L7iXToGIWTE/hqdefault.jpg"
       },
       "summarySource": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
       "related": [
-        "christmas-eve-storms-bring-flight-chaos-and-flood-warnings-to-us-febdab",
-        "20-women-killed-in-second-nigeria-stampede-during-christmas-food-distrib-0c5720"
+        "christmas-eve-storms-bring-flight-chaos-and-flood-warnings-to-us-febdab"
       ]
-    },
-    "couple-told-to-move-caravan-parked-outside-their-flood-wrecked-home-a31784": {
-      "id": "couple-told-to-move-caravan-parked-outside-their-flood-wrecked-home-a31784",
-      "headline": "Couple told to move caravan parked outside their flood-wrecked home",
-      "deck": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-      "precis": "Couple told to move caravan parked outside their flood-wrecked home, according to BBC News. Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast. Read the original at BBC News.",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo",
-      "sourceHome": "https://www.bbc.com/news",
-      "author": "",
-      "published": {
-        "iso": "2026-12-25T02:33:42+08:00",
-        "display": "25 December 2026, 2:33 AM HKT",
-        "short": "25 Dec, 2:33 AM HKT",
-        "folio": "Friday, 25 December 2026"
-      },
-      "desk": "science",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbb3/live/5de33e30-ff7b-11f1-8061-f1fe7bbd3e63.jpg",
-      "imageCredit": "BBC News (feed image)",
-      "video": null,
-      "summarySource": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-      "related": []
     },
     "mistletoe-claims-world-record-for-largest-genome-ever-assembled-ab61ac": {
       "id": "mistletoe-claims-world-record-for-largest-genome-ever-assembled-ab61ac",
@@ -2015,28 +1988,6 @@
       "summarySource": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions It was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a pre-rolled joint for the first time in his life and unexpectedly found relief from the physical and mental pain that had plagued him for years. “My wife said I looked like 10 years had come off me,” sa",
       "related": []
     },
-    "public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind-a53896": {
-      "id": "public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind-a53896",
-      "headline": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-      "deck": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity…",
-      "precis": "Public warning needed as vulnerable people turn to AI chatbots, says Mind. UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said vulnerable people were increasingly turning to chatbots, often because professional help was scarce, while others put themselves at risk by building relationships with the programs instead of people. Read the original at The Guardian.",
-      "source": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-      "sourceHome": "https://www.theguardian.com/",
-      "author": "Ian Sample Science editor",
-      "published": {
-        "iso": "2026-12-25T01:00:28+08:00",
-        "display": "25 December 2026, 1:00 AM HKT",
-        "short": "25 Dec, 1:00 AM HKT",
-        "folio": "Friday, 25 December 2026"
-      },
-      "desk": "science",
-      "image": "https://i.guim.co.uk/img/media/d7ecb3462c6dc2eacd6994db566e10c1bc03863d/538_0_4791_3834/master/4791.jpg?width=140&quality=85&auto=format&fit=max&s=2037cf093b61446ddf02ddb4cfad9e98",
-      "imageCredit": "The Guardian (feed image)",
-      "video": null,
-      "summarySource": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said vulnerab",
-      "related": []
-    },
     "all-the-evidence-says-it-s-bad-for-me-so-why-can-t-i-get-off-social-medi-1ff0e9": {
       "id": "all-the-evidence-says-it-s-bad-for-me-so-why-can-t-i-get-off-social-medi-1ff0e9",
       "headline": "All the evidence says it's bad for me, so why can’t I get off social media? | Devi Sridhar",
@@ -2058,6 +2009,7 @@
       "video": null,
       "summarySource": "The original idea is still meaningful: we want to feel part of something bigger than ourselves. But we need a new model that prioritises people over profit I care what other people think about issues, whether it be the latest US election results or the final of Celebrity Traitors. I enjoy learning from my colleagues’ latest research articles, reading the insights of experienced journalists and hea",
       "related": [
+        "why-new-us-chip-controls-will-be-all-but-impossible-to-enforce-410a1e",
         "the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-aw-762785"
       ]
     },
@@ -2079,14 +2031,7 @@
       "desk": "opinion",
       "image": "https://i.guim.co.uk/img/media/0cfa2053e78a06b11ca35f98295485d214cfa722/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6463865fe6a52a4133355fb79ba9d5f7",
       "imageCredit": "The Guardian (feed image)",
-      "video": {
-        "youtubeId": "EDmw6qg9Xoo",
-        "channel": "BBC News",
-        "title": "On set with the cast of the new Harry Potter TV series | BBC News",
-        "watchUrl": "https://www.youtube.com/watch?v=EDmw6qg9Xoo",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/EDmw6qg9Xoo",
-        "poster": "https://i.ytimg.com/vi/EDmw6qg9Xoo/hqdefault.jpg"
-      },
+      "video": null,
       "summarySource": "",
       "related": []
     },
@@ -2130,14 +2075,7 @@
       "desk": "opinion",
       "image": "https://i.guim.co.uk/img/media/55f266126ee38eb3984dcdbe9176784c63e01e67/0_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=91ee5fd8cda4927c61c686a864a8de6e",
       "imageCredit": "The Guardian (feed image)",
-      "video": {
-        "youtubeId": "D4RBYOzBiPQ",
-        "channel": "The Guardian",
-        "title": "Want a sustainable way to eat fish? Forget it, there isn't one",
-        "watchUrl": "https://www.youtube.com/watch?v=D4RBYOzBiPQ",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/D4RBYOzBiPQ",
-        "poster": "https://i.ytimg.com/vi/D4RBYOzBiPQ/hqdefault.jpg"
-      },
+      "video": null,
       "summarySource": "Data shows more divorces are happening at the two-decade mark. Here are some reasons why – and how to tackle them According to figures from the Office for National Statistics, the seven-year itch that many marriages face has been overtaken by the 20-year glitch . The data shows that more than a quarter of divorces between opposite-sex couples in England and Wales happen after two decades or more t",
       "related": []
     },
@@ -2159,14 +2097,7 @@
       "desk": "opinion",
       "image": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
       "imageCredit": "The Guardian (feed image)",
-      "video": {
-        "youtubeId": "QHHsvXiYSCU",
-        "channel": "The Guardian",
-        "title": "The shape of 2026: the Guardian view on a year of shocks",
-        "watchUrl": "https://www.youtube.com/watch?v=QHHsvXiYSCU",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/QHHsvXiYSCU",
-        "poster": "https://i.ytimg.com/vi/QHHsvXiYSCU/hqdefault.jpg"
-      },
+      "video": null,
       "summarySource": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made. On",
       "related": []
     },
@@ -2283,34 +2214,34 @@
   },
   "deskLists": {
     "world": [
-      "could-drink-makers-switch-to-cartons-beverage-container-return-scheme-pu-a2a31e",
-      "commentary-it-s-time-to-socially-exile-the-speakerphone-set-and-their-se-848e5a",
-      "hezbollah-s-top-military-commander-targeted-in-air-strike-israel-says-e0673e",
-      "suspected-russian-drone-crashes-in-southeast-poland-f98dfb",
+      "recent-data-breaches-in-singapore-involved-use-of-ai-enabled-tools-inclu-7d3329",
+      "people-killed-in-crush-at-cameroon-stadium-before-tiakola-concert-ceb6a2",
+      "hezbollah-s-top-military-commander-killed-in-israeli-air-strike-e0673e",
+      "england-faces-more-water-restrictions-this-summer-unless-heavy-rain-fall-1257f6",
+      "hezbollah-says-top-commander-killed-in-israeli-strike-near-beirut-776b7d",
+      "up-to-88-a-swim-victorian-council-latest-to-consider-closing-or-scaling-d6b5fc",
+      "india-news-texas-couple-held-over-child-sexual-abuse-244260",
+      "bunnings-warns-all-online-customers-they-may-have-been-affected-in-cyber-e351fd",
+      "israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-a-9dbf3f",
+      "the-church-abandoned-us-kerala-nun-on-her-fight-for-justice-against-cath-fe78ed",
       "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activity-draws-att-f540fe",
-      "referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal-2896ac",
-      "pro-netanyahu-protesters-clash-with-israeli-police-set-fires-91fe8c",
-      "crowd-crush-kills-21-people-waiting-for-food-and-christmas-gifts-in-nige-b58b82",
-      "israeli-military-says-it-struck-senior-hezbollah-member-4210dd",
-      "russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-d4f0c6",
-      "ngumoha-shines-but-isak-poor-player-ratings-for-hull-v-liverpool-4d0a47",
-      "israeli-strikes-in-gaza-kill-nine-including-child-hamas-media-reports-a-69c03b",
-      "turkey-put-hamas-chief-under-protection-over-israel-assassination-fears-6f31c0"
+      "wave-of-us-military-aircraft-positioning-near-cuba-report-3f7245",
+      "us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been-7aad5f"
     ],
     "hong-kong": [
-      "can-ai-topple-live-action-china-leads-the-trend-as-microdramas-captivate-287c93",
-      "israel-s-new-pm-warns-against-incitement-as-anti-government-protest-turn-8778c7",
-      "the-clock-is-ticking-for-western-tech-to-lock-in-a-stake-in-china-s-futu-c59632",
-      "man-kills-4-including-3-children-in-florida-stabbing-afd3ed",
-      "north-korean-leader-kim-jong-un-opens-ski-resort-as-daughter-hits-slopes-85787b",
-      "marriage-equality-aligns-with-asian-family-values-not-western-imports-9bdd8d",
-      "20-women-killed-in-second-nigeria-stampede-during-christmas-food-distrib-0c5720",
-      "behind-a-unesco-recognised-indonesian-food-staple-a-livelihood-increasin-67e5ad",
-      "best-of-hkfp-2026-our-top-features-and-most-popular-stories-of-the-year-e2c250",
-      "malaysia-steps-up-maritime-security-off-sabah-amid-renewed-philippine-te-de1d91",
-      "malaysia-in-2026-how-anwar-s-allies-turned-rivals-and-put-his-government-fabc84",
-      "global-competition-for-share-of-china-s-glp-1-market-set-to-heat-up-in-2-4b3dec",
-      "heavy-snowfall-avalanche-kill-seven-in-indian-kashmir-cd364d"
+      "charity-calls-for-better-mental-health-support-for-ethnic-minority-hongk-52ef54",
+      "breaking-the-fall-how-two-hong-kong-stuntmen-survive-a-fading-soundstage-dbd142",
+      "hong-kong-hit-by-internet-outage-after-2006-taiwan-earthquake-scmp-archi-f42a9f",
+      "hong-kong-must-adopt-bottom-line-thinking-to-weather-global-risks-paul-c-55219d",
+      "hong-kong-s-livi-bank-suspends-fps-transfers-on-app-after-detecting-unus-ba6320",
+      "can-hong-kong-s-drone-shows-scale-new-heights-with-end-of-symphony-of-li-4630ec",
+      "japan-automakers-to-roll-out-ai-powered-driving-systems-235e9b",
+      "mizuho-seeks-to-bring-more-u-s-stock-deals-to-japan-households-548bb7",
+      "japan-agrees-to-57-spending-hike-for-hosting-u-s-troops-cf8e84",
+      "trumpian-turmoil-will-continue-into-2027-641940",
+      "yayoi-kusama-was-in-a-league-of-her-own-who-comes-next-d12781",
+      "pharmacy-scheme-offers-closer-care-f294f8",
+      "israel-says-it-killed-hezbollah-chief-of-staff-in-lebanon-6a569d"
     ],
     "business": [
       "drugs-are-a-drain-on-britain-s-economy-politicians-must-tackle-the-issue-6ec1bb",
@@ -2322,25 +2253,25 @@
       "are-influencers-changing-the-way-we-see-car-boot-sales-107d9f",
       "crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-c-cd38f1",
       "how-ai-companies-can-avoid-paying-their-fair-share-23c249",
+      "us-and-china-agree-to-extend-trade-truce-by-six-months-2adf69",
+      "china-and-eu-criticise-us-move-to-restrict-ai-chip-exports-94ac4f",
       "no-turkey-and-a-dip-in-the-hot-tub-living-off-grid-over-the-festive-seas-e348ca",
-      "christmas-shows-our-fears-can-be-met-with-hope-beyond-measure-119140",
-      "hmrc-was-owed-27bn-in-overdue-tax-this-autumn-amid-economic-squeeze-d42a1d",
-      "could-an-exit-tax-end-italy-s-position-as-a-haven-for-the-super-rich-32170e"
+      "why-new-us-chip-controls-will-be-all-but-impossible-to-enforce-410a1e"
     ],
     "sport": [
+      "australia-v-new-zealand-third-men-s-test-day-two-live-34e8c8",
+      "bill-belichick-spared-five-gallon-mayonnaise-bath-as-illinois-rout-unc-i-e5da2d",
       "hong-kong-food-fair-draws-boxing-day-crowds-but-not-all-stall-holders-ar-f601d7",
+      "burrow-throws-four-tds-in-bengals-rout-before-commanders-rally-past-viki-69164d",
+      "tribeca-loyal-extends-lead-in-sydney-to-hobart-race-as-first-retirements-6fbdd0",
       "brighton-routs-struggling-fulham-to-move-into-second-place-in-premier-le-a9d980",
+      "is-the-injury-time-out-law-flawed-4bedea",
+      "donnarumma-needs-to-be-taken-out-of-man-city-team-rooney-7daff9",
+      "australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-eng-30c0f8",
+      "you-have-to-think-to-change-something-maresca-on-donnarumma-error-02311e",
       "pochettino-wants-man-utd-players-to-ignore-transfer-rumours-1dd384",
-      "cool-haaland-hapless-donnarumma-newcastle-v-man-city-player-ratings-38d021",
-      "newcastle-united-v-manchester-city-premier-league-live-520885",
-      "tribeca-loyal-surges-ahead-in-sydney-to-hobart-yacht-race-6fbdd0",
-      "heavy-rain-and-strong-winds-sweep-in-on-boxing-day-ced2da",
-      "gloucester-roar-into-prem-top-four-after-red-mist-descends-on-sale-0e76fb",
-      "the-referee-panicked-iraola-critical-over-hull-equaliser-466657",
-      "man-utd-and-barcelona-eye-mateta-sunday-s-gossip-f2dc5c",
-      "gomez-unsure-why-he-was-asked-to-leave-pitch-81c328",
-      "premier-league-is-tighter-than-ever-but-guardiola-s-perpetual-revolution-6db657",
-      "gloucester-go-third-after-edging-to-win-at-sale-3c5cdc"
+      "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle-1ea982",
+      "contentious-hull-equaliser-earns-draw-with-liverpool-fad183"
     ],
     "culture": [
       "harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-as-christmas-day-viewi-f074dc",
@@ -2360,17 +2291,17 @@
     "science": [
       "darkest-accessible-skies-in-europe-astronomers-back-reserve-in-scottish-6f9bd6",
       "sound-may-someday-be-an-aspect-of-ice-skating-judging-19ce1b",
+      "gravity-isn-t-enough-the-spotted-lanternfly-s-waste-disposal-system-need-60bc9f",
       "i-m-spending-christmas-day-on-christmas-island-with-100-million-crabs-9f8b21",
       "how-the-west-s-new-animal-arrivals-are-settling-in-822ede",
       "christmas-eve-storms-bring-flight-chaos-and-flood-warnings-to-us-febdab",
+      "dr-congo-floods-kill-at-least-115-in-kinshasa-0fca78",
       "christmas-eve-spacewalk-crew-encounters-repeated-problems-during-urgent-332b07",
-      "couple-told-to-move-caravan-parked-outside-their-flood-wrecked-home-a31784",
       "mistletoe-claims-world-record-for-largest-genome-ever-assembled-ab61ac",
       "fear-among-doctors-after-ai-found-to-abandon-medical-advice-as-patients-0ba152",
       "curb-chemicals-linked-to-infertility-cancer-and-brain-damage-un-urges-24eb90",
       "spacex-s-starship-fully-caught-upon-earth-re-entry-for-first-time-it-cou-87642b",
-      "demand-for-medical-cannabis-is-soaring-could-it-soon-be-available-on-nhs-2e7765",
-      "public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind-a53896"
+      "demand-for-medical-cannabis-is-soaring-could-it-soon-be-available-on-nhs-2e7765"
     ],
     "opinion": [
       "all-the-evidence-says-it-s-bad-for-me-so-why-can-t-i-get-off-social-medi-1ff0e9",
@@ -2387,24 +2318,21 @@
   },
   "credits": {
     "feeds": [
+      "Al Jazeera",
       "BBC News",
       "BBC Sport",
       "CNA",
-      "France 24",
+      "Deutsche Welle",
       "Hong Kong Free Press",
       "NPR",
       "South China Morning Post",
       "The Guardian",
-      "The Japan Times"
+      "The Japan Times",
+      "news.gov.hk"
     ],
     "videoChannels": [
-      "Al Jazeera English",
       "Associated Press",
-      "BBC News",
-      "FRANCE 24 English",
-      "Reuters",
-      "Sky News",
-      "The Guardian"
+      "Sky News"
     ],
     "weather": "Hong Kong Observatory open data, when shown",
     "note": "Headlines, times and facts are taken from public RSS feeds and official open data. Article bodies are not reproduced. Living plates use official YouTube embeds from news organisations, restyled as press plates, or still photographs supplied by those feeds."
